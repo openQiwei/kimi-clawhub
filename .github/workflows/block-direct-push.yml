@@ -1,0 +1,35 @@
+name: 🚫 Block Direct Push to Main
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  check-direct-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Check if push is from PR
+        if: github.event_name == 'push' && github.event.pusher.name != 'github-actions[bot]'
+        run: |
+          echo "🚨 Direct push to main branch detected!"
+          echo "Pusher: ${{ github.event.pusher.name }}"
+          echo "Commit: ${{ github.event.head_commit.message }}"
+          echo ""
+          echo "❌ 禁止直接推送到 main 分支！"
+          echo "请使用 Pull Request 流程："
+          echo "  1. 创建功能分支: git checkout -b feature/xxx"
+          echo "  2. 提交更改并推送"
+          echo "  3. 在 GitHub 创建 PR 请求合并"
+          exit 1
+
+      - name: ✅ PR Merge Accepted
+        if: github.event_name == 'pull_request'
+        run: |
+          echo "✅ Pull Request 合并到 main 分支 - 允许"

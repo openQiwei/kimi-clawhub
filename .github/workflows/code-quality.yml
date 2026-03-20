@@ -1,0 +1,54 @@
+name: ✅ Code Quality Check
+
+on:
+  push:
+    branches: [ main, 'feature/**' ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  quality-check:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check Python syntax
+        run: |
+          echo "🔍 检查 Python 文件语法..."
+          find . -name "*.py" -not -path "./.git/*" | while read file; do
+            python3 -m py_compile "$file" 2>/dev/null || echo "❌ 语法错误: $file"
+          done
+          echo "✅ Python 语法检查完成"
+
+      - name: Check JSON validity
+        run: |
+          echo "🔍 检查 JSON 文件格式..."
+          find . -name "*.json" -not -path "./.git/*" | while read file; do
+            python3 -c "import json; json.load(open('$file'))" 2>/dev/null || echo "❌ JSON 错误: $file"
+          done
+          echo "✅ JSON 格式检查完成"
+
+      - name: Check file sizes
+        run: |
+          echo "🔍 检查大文件..."
+          find . -type f -size +10M -not -path "./.git/*" | while read file; do
+            echo "⚠️ 大文件警告 (>10MB): $file"
+          done
+          echo "✅ 文件大小检查完成"
+
+      - name: Check sensitive files
+        run: |
+          echo "🔍 检查敏感文件..."
+          if find . -name "*.key" -o -name "*.pem" -o -name ".env" -o -name "id_*" | grep -q .; then
+            echo "⚠️ 发现可能的敏感文件，请确认是否已添加到 .gitignore"
+            find . -name "*.key" -o -name "*.pem" -o -name ".env" -o -name "id_*" | grep -v ".git"
+          else
+            echo "✅ 未发现明显的敏感文件"
+          fi

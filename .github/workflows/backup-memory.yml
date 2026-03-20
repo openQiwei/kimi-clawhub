@@ -1,0 +1,65 @@
+name: 🔄 Daily Memory Backup
+
+on:
+  schedule:
+    # 每天凌晨 2 点 UTC 运行（北京时间 10:00 AM）
+    - cron: '0 2 * * *'
+  workflow_dispatch:  # 支持手动触发
+
+jobs:
+  backup-memory:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Git
+        run: |
+          git config --local user.email "actions@github.com"
+          git config --local user.name "GitHub Actions"
+
+      - name: Check memory folder changes
+        id: check_changes
+        run: |
+          if [ -d "memory" ]; then
+            git add memory/
+            if git diff --cached --quiet; then
+              echo "changed=false" >> $GITHUB_OUTPUT
+              echo "✅ Memory 文件夹没有变化，无需备份"
+            else
+              echo "changed=true" >> $GITHUB_OUTPUT
+              echo "📋 Memory 文件夹有变化，准备备份"
+            fi
+          else
+            echo "changed=false" >> $GITHUB_OUTPUT
+            echo "⚠️ Memory 文件夹不存在"
+          fi
+
+      - name: Backup to backup-memory branch
+        if: steps.check_changes.outputs.changed == 'true'
+        run: |
+          BACKUP_BRANCH="backup-memory-$(date +%Y%m%d)"
+          
+          # 创建备份分支
+          git checkout -b $BACKUP_BRANCH
+          
+          # 只提交 memory 文件夹
+          git commit -m "🔄 Daily memory backup: $(date +%Y-%m-%d)"
+          
+          # 推送备份分支
+          git push origin $BACKUP_BRANCH
+          
+          echo "✅ 备份完成: $BACKUP_BRANCH"
+
+      - name: Update backup log
+        if: steps.check_changes.outputs.changed == 'true'
+        run: |
+          echo "| $(date +%Y-%m-%d) | $(git rev-parse --short HEAD) | 自动备份 |" >> BACKUP_LOG.md
+          git add BACKUP_LOG.md
+          git commit -m "📝 Update backup log: $(date +%Y-%m-%d)" || true
+          git push origin HEAD:main || true
