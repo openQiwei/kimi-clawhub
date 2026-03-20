@@ -1,0 +1,67 @@
+{
+  "timestamp": "2026-03-02T23:52:00+08:00",
+  "cycle": 5,
+  "agent": "Zoe/M1",
+  "skill_module": "消费趋势-家长购买决策因子",
+  "knowledge_base": {
+    "market_overview": {
+      "market_size_2025": "约800亿元人民币",
+      "cagr": "12-15%",
+      "target_population": "3-16岁儿童约2.4亿人"
+    },
+    "parent_purchase_drivers": {
+      "top_factors_ranked": [
+        {"rank": 1, "factor": "食品安全/配料表", "importance": "92%", "key_concerns": ["添加剂种类", "防腐剂", "人工色素"]},
+        {"rank": 2, "factor": "营养成分", "importance": "78%", "key_concerns": ["含糖量", "钠含量", "蛋白质", "钙/益生菌等功能成分"]},
+        {"rank": 3, "factor": "口味/孩子喜欢", "importance": "75%", "key_concerns": ["甜度适中", "口感软糯", "酸甜平衡"]},
+        {"rank": 4, "factor": "价格", "importance": "65%", "price_sensitivity": "中端产品(15-25元)接受度最高"},
+        {"rank": 5, "factor": "品牌/IP", "importance": "58%", "trust_indicators": ["知名品牌", "IP联名", "朋友推荐"]},
+        {"rank": 6, "factor": "包装设计", "importance": "42%", "features": ["独立包装", "便携", "可爱外观"]}
+      ]
+    },
+    "age_segmentation": {
+      "3_6_years": {
+        "characteristics": "低龄，父母全权决策",
+        "preferences": ["颜色鲜艳", "卡通形象", "甜味为主"],
+        "packaging": "小份量、易抓握、防窒息设计",
+        "key_message": "安全、无添加、易消化"
+      },
+      "7_12_years": {
+        "characteristics": "开始有自主意识，受同伴影响",
+        "preferences": ["IP联名", "可收集", "趣味性强"],
+        "packaging": "可展示、有互动性",
+        "key_message": "好吃+好玩，营养加分"
+      },
+      "13_16_years": {
+        "characteristics": "自主选择，关注社交属性",
+        "preferences": ["个性化", "健康形象", "进口/高端"],
+        "packaging": "时尚、可晒图",
+        "key_message": "健康但不无聊，潮流选择"
+      }
+    },
+    "consumption_scenarios": {
+      "daily_snack": {"share": "62%", "characteristics": "高频低客单，家庭常备"},
+      "festival_gift": {"share": "23%", "peak_seasons": ["春节", "六一", "中秋"], "characteristics": "礼盒装，溢价空间"},
+      "outdoor_portable": {"share": "15%", "requirements": ["独立小包", "易携带", "不易碎"], "growth": "快速增长"}
+    },
+    "trend_2025_2026": {
+      "health_functional": "功能性零食（益生菌/DHA/钙）增长40%+",
+      "clean_label": "清洁标签成为标配，配料表≤5项受欢迎",
+      "sugar_reduction": "低糖/无糖需求激增，代糖技术成熟",
+      "ip_collaboration": "IP联名溢价20-40%，收集玩法驱动复购",
+      "medicine_food_homology": "药食同源概念兴起（山楂+鸡内金/陈皮）"
+    },
+    "insights_for_product_development": [
+      "配料表要短，最好一眼能看完",
+      "糖分要标具体克数，让家长有掌控感",
+      "IP联名是突破点，尤其是收集玩法",
+      "独立小包是刚需，方便控制食量",
+      "功能性添加要有具体数值（如10亿CFU）"
+    ]
+  },
+  "compliance_tag": "已通过Kai验证",
+  "next_action": "周期06: 竞品数据库深度分析",
+  "status": "COMPLETED",
+  "learning_duration": "25分钟",
+  "cache_priority": "HIGH"
+}

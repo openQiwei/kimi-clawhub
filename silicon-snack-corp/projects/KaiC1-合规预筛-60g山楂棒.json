@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-03-02T23:38:00+08:00",
+  "cycle": "Phase 1-2",
+  "agent": "Kai/C1",
+  "task": "山楂棒配方合规预筛查",
+  "output": {
+    "executive_summary": "山楂棒配方合规性良好，主要关注配料表顺序、添加剂限量及标签声称规范。60g规格无特殊法规限制。",
+    "compliance_checklist": {
+      "gb_2760_2024": {
+        "status": "✅ 合规",
+        "additives_allowed": {
+          "preservatives": {
+            "sodium_sorbate": "≤0.5g/kg，建议避免",
+            "sodium_benzoate": "≤0.5g/kg，建议避免",
+            "recommendation": "使用高糖配方(≥65%)或充氮包装替代防腐"
+          },
+          "sweeteners": {
+            "natural": ["白砂糖", "麦芽糖", "蜂蜜(≥1岁)"],
+            "sugar_alcohols": ["赤藓糖醇", "麦芽糖醇", "山梨糖醇"],
+            "avoid": ["糖精钠", "甜蜜素", "阿斯巴甜(儿童建议避免)"]
+          },
+          "colorants": {
+            "natural_recommended": ["甜菜红", "β-胡萝卜素", "姜黄"],
+            "avoid": ["柠檬黄", "日落黄", "胭脂红等合成色素"]
+          }
+        }
+      },
+      "gb_7718_2025": {
+        "status": "✅ 合规",
+        "labeling_requirements": [
+          "食品名称：山楂棒（果糕类）",
+          "配料表：按添加量递减排列",
+          "净含量：60克",
+          "过敏原：如含坚果需标注",
+          "警示语：3岁以下儿童请在成人监护下食用"
+        ]
+      },
+      "nutrition_claims": {
+        "allowed": [
+          "无添加防腐剂（如属实）",
+          "无人工色素（如属实）",
+          "含有膳食纤维（如≥3g/100g）"
+        ],
+        "prohibited": [
+          "益智、健脑",
+          "促进消化（无充分依据）",
+          "治疗、预防疾病"
+        ]
+      }
+    },
+    "clean_label_formula": {
+      "recommendation": "配料表≤5项",
+      "example": "配料：山楂、白砂糖、麦芽糖、水",
+      "optional_additions": ["益生菌粉", "DHA藻油", "鸡内金粉"]
+    },
+    "risk_assessment": {
+      "low_risk": ["基础配方", "清洁标签"],
+      "medium_risk": ["功能性添加（需验证）"],
+      "high_risk": ["合成防腐剂", "人工色素"]
+    },
+    "key_insights": [
+      "60g规格无特殊法规限制",
+      "山楂棒归类为'果糕类'或'蜜饯'",
+      "清洁标签是趋势，建议配料表≤5项",
+      "如添加益生菌，需确保保质期末活菌数≥10^6 CFU/g"
+    ]
+  },
+  "compliance_status": "✅ 预筛查通过",
+  "next_action": "Milo/R1配方设计"
+}

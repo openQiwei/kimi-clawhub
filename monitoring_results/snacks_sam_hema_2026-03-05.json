@@ -1,0 +1,216 @@
+{
+  "report_meta": {
+    "title": "山姆/盒马渠道膨化零食竞品数据报告",
+    "date": "2026-03-05",
+    "source": ["山姆会员店", "盒马鲜生"],
+    "category": "膨化零食"
+  },
+  "sam_club_data": {
+    "channel": "山姆会员店",
+    "positioning": "高端会员制仓储店",
+    "membership_fee": {
+      "普通会员": "260元/年",
+      "卓越会员": "680元/年"
+    },
+    "products": [
+      {
+        "product_name": "趣莱福蒜味虾片",
+        "brand": "FINUTE/趣莱福（韩国进口）",
+        "price": "29.9元",
+        "specification": "300g/袋",
+        "flavor": "蒜香味",
+        "process_feature": "韩国膨化工艺，零反式脂肪酸",
+        "packaging": "大袋装（蓝色包装，山姆特供加量版）",
+        "unit_price": "约99.7元/kg",
+        "sales_rank": "连续18个月位列膨化销量前三",
+        "notes": "山姆特供300g版本（常规240g），虾肉含量13.47%"
+      },
+      {
+        "product_name": "趣莱福墨西哥风味玉米片",
+        "brand": "FINUTE/趣莱福",
+        "price": "约30元",
+        "specification": "82g/袋",
+        "flavor": "墨西哥风味",
+        "process_feature": "进口膨化工艺",
+        "packaging": "袋装",
+        "unit_price": "约366元/kg"
+      },
+      {
+        "product_name": "乐事原味薯片",
+        "brand": "Lay's/乐事",
+        "price": "约35-45元",
+        "specification": "大包装分享装",
+        "flavor": "原味",
+        "process_feature": "传统油炸工艺",
+        "packaging": "大袋装",
+        "notes": "适合家庭分享"
+      },
+      {
+        "product_name": "啪啪通虾片",
+        "brand": "Papatonk/啪啪通（印尼进口）",
+        "price": "约35-40元",
+        "specification": "85g-170g/袋",
+        "flavor": "原味",
+        "process_feature": "印尼传统工艺，35%含虾量",
+        "packaging": "袋装",
+        "notes": "网红进口虾片"
+      },
+      {
+        "product_name": "多力多滋玉米片",
+        "brand": "Doritos/多力多滋",
+        "price": "约10-15元",
+        "specification": "150g/袋",
+        "flavor": "美式烧烤味、超浓芝士味",
+        "process_feature": "薄脆工艺",
+        "packaging": "袋装",
+        "notes": "印尼进口"
+      },
+      {
+        "product_name": "PopCorners哔啵脆玉米片",
+        "brand": "PopCorners",
+        "price": "约20-30元",
+        "specification": "142g/袋",
+        "flavor": "咸甜味、甜辣味、海盐味",
+        "process_feature": "非油炸空气烘焙技术",
+        "packaging": "袋装",
+        "notes": "赵露思推荐，非健康零食"
+      },
+      {
+        "product_name": "脆升升波浪薯条",
+        "brand": "脆升升",
+        "price": "约20-30元",
+        "specification": "20g×多包/盒",
+        "flavor": "原味、蒜香黄油味、蜂蜜黄油味",
+        "process_feature": "鲜切马铃薯，真空低温锁鲜技术",
+        "packaging": "盒装内含独立小包装",
+        "notes": "立体波浪造型"
+      },
+      {
+        "product_name": "卡乐比薯条三兄弟",
+        "brand": "Calbee/卡乐比（日本进口）",
+        "price": "约75元",
+        "specification": "18g×10袋/盒",
+        "flavor": "淡盐味、黄油酱油味、番茄味",
+        "process_feature": "北海道工艺",
+        "packaging": "礼盒装",
+        "notes": "高端进口薯条"
+      }
+    ]
+  },
+  "hema_data": {
+    "channel": "盒马鲜生",
+    "positioning": "新零售平台，数据和技术驱动",
+    "store_count": "400+家门店（截至2025年3月）",
+    "products": [
+      {
+        "product_name": "黄芥末莳萝酸黄瓜味原切薯片",
+        "brand": "盒马自有品牌",
+        "price": "9.9元",
+        "specification": "105g/袋",
+        "flavor": "黄芥末+莳萝+酸黄瓜复合风味",
+        "process_feature": "鲜切马铃薯，薄切热漂工艺，不含反式脂肪酸",
+        "packaging": "袋装",
+        "unit_price": "约94.3元/kg",
+        "sales_performance": "App上累计超1000条用户评价",
+        "notes": "猎奇口味代表，年轻消费者喜爱"
+      },
+      {
+        "product_name": "盒马原切薯片（黄芥末莳萝酸黄瓜味）",
+        "brand": "盒马自有品牌",
+        "price": "约12.9元（代购价）",
+        "specification": "150g/袋",
+        "flavor": "黄芥末莳萝酸黄瓜味",
+        "process_feature": "原切工艺",
+        "packaging": "袋装",
+        "unit_price": "约86元/kg"
+      },
+      {
+        "product_name": "盒马果蔬焙烤脆薯片",
+        "brand": "盒马自有品牌",
+        "price": "约14.58元",
+        "specification": "160g/袋",
+        "flavor": "欧芹沙拉味",
+        "process_feature": "焙烤工艺，非油炸，含膳食纤维",
+        "packaging": "袋装",
+        "notes": "健康化零食"
+      }
+    ],
+    "trends": {
+      "innovation_strategy": "猎奇口味成新流量密码",
+      "featured_products": [
+        "皮蛋玉米片（售价约22元/包）",
+        "啤酒味薯片",
+        "腊肉味脆条"
+      ],
+      "consumer_insight": "Z世代把零食当成社交货币，注重个性化和新鲜感"
+    }
+  },
+  "market_trends": {
+    "flavor_trends": [
+      {
+        "trend": "猎奇口味",
+        "examples": ["黄芥末莳萝酸黄瓜味", "皮蛋味", "啤酒味", "腊肉味", "臭豆腐味"],
+        "driver": "Z世代追求新鲜感和社交分享"
+      },
+      {
+        "trend": "经典口味",
+        "examples": ["原味", "蒜香味", "烧烤味", "番茄味", "海盐味"],
+        "driver": "大众基础需求，复购率高"
+      },
+      {
+        "trend": "跨界融合",
+        "examples": ["小龙虾味", "酸菜鱼味", "芝士味", "蜂蜜黄油味"],
+        "driver": "口味创新，差异化竞争"
+      }
+    ],
+    "process_trends": [
+      {
+        "process": "非油炸/烘焙",
+        "brands": ["好丽友薯愿", "乐事PopCorners", "盒马自有品牌"],
+        "selling_point": "零反式脂肪酸，健康轻负担"
+      },
+      {
+        "process": "真空低温锁鲜",
+        "brands": ["脆升升", "部分进口品牌"],
+        "selling_point": "保留原味，口感酥脆"
+      },
+      {
+        "process": "鲜切原切",
+        "brands": ["盒马", "乐事部分产品"],
+        "selling_point": "真实食材，口感更佳"
+      }
+    ],
+    "packaging_trends": [
+      "大包装家庭分享装（山姆模式）",
+      "小包装便携装（盒马模式）",
+      "独立小包装（方便携带和分享）",
+      "礼盒装（适合送礼）"
+    ]
+  },
+  "price_analysis": {
+    "sam_club": {
+      "price_range": "20-80元",
+      "unit_price_characteristics": "大包装，单位克价较低，适合家庭囤货",
+      "examples": {
+        "趣莱福虾片": "29.9元/300g = 99.7元/kg",
+        "卡乐比薯条": "约75元/180g = 416元/kg"
+      }
+    },
+    "hema": {
+      "price_range": "9-25元",
+      "unit_price_characteristics": "小包装，单价低，适合尝鲜",
+      "examples": {
+        "黄芥末薯片": "9.9元/105g = 94.3元/kg",
+        "果蔬脆片": "约14.58元/160g = 91元/kg"
+      }
+    }
+  },
+  "brand_distribution": {
+    "imported_brands": ["趣莱福(韩国)", "卡乐比(日本)", "啪啪通(印尼)", "多力多滋", "PopCorners"],
+    "domestic_brands": ["乐事", "脆升升", "上好佳", "好丽友"],
+    "private_labels": {
+      "山姆": ["Member's Mark"],
+      "盒马": ["盒马自有品牌"]
+    }
+  }
+}

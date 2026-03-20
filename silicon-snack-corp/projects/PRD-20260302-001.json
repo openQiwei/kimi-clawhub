@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-03-02T23:29:00+08:00",
+  "project_id": "SNACK-20260302-001",
+  "project_name": "60g自立袋装山楂棒",
+  "initiated_by": "Luna",
+  "status": "INITIATED",
+  "requirements": {
+    "product_name": "山楂棒",
+    "package_type": "60g自立袋装",
+    "target_age": "3-12岁",
+    "product_category": "山楂零食",
+    "package_features": ["自立袋", "60g", "便携", "易储存"]
+  },
+  "task_allocation": {
+    "phase_1_research": {
+      "duration": "24h",
+      "tasks": [
+        {"agent": "Zoe/M1", "task": "竞品60g山楂棒市场调研", "priority": "high"},
+        {"agent": "Kai/C1", "task": "山楂棒配方合规预筛查", "priority": "high"},
+        {"agent": "Milo/R1", "task": "60g自立袋技术可行性评估", "priority": "medium"}
+      ]
+    },
+    "phase_2_design": {
+      "duration": "48h",
+      "tasks": [
+        {"agent": "Milo/R1", "task": "60g山楂棒配方设计", "priority": "high"},
+        {"agent": "Milo/R2", "task": "口感维度设计与评估", "priority": "medium"},
+        {"agent": "Milo/R3", "task": "自立袋包装方案设计", "priority": "high"},
+        {"agent": "Zoe/M2", "task": "产品定位与卖点提炼", "priority": "high"},
+        {"agent": "Zoe/M3", "task": "60g规格定价策略", "priority": "medium"},
+        {"agent": "Kai/C1", "task": "配方合规确认", "priority": "high"},
+        {"agent": "Kai/C2", "task": "标签设计与审核", "priority": "medium"}
+      ]
+    },
+    "phase_3_integration": {
+      "duration": "24h",
+      "tasks": [
+        {"agent": "Luna", "task": "方案整合与双重逻辑验证", "priority": "high"}
+      ]
+    }
+  },
+  "expected_delivery": "2026-03-05T23:29:00+08:00",
+  "compliance_check": "待执行",
+  "dual_logic_check": "待验证: 孩子喜欢 + 家长放心"
+}

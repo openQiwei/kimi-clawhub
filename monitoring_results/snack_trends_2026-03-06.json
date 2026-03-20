@@ -1,0 +1,636 @@
+{
+  "fetch_time": "2026-03-06T10:34:42.563977",
+  "xiaohongshu": {
+    "source": "xiaohongshu",
+    "fetch_time": "2026-03-06T10:32:53.801456",
+    "method": "playwright",
+    "hot_topics": [
+      {
+        "rank": 4,
+        "keyword": "全部\n图文\n视频\n用户\n筛选",
+        "hot_score": 0,
+        "timestamp": "2026-03-06T10:32:59.634127"
+      },
+      {
+        "rank": 5,
+        "keyword": "全部\n图文\n视频\n用户\n筛选",
+        "hot_score": 0,
+        "timestamp": "2026-03-06T10:32:59.636338"
+      }
+    ],
+    "keyword_search": [
+      {
+        "platform": "xiaohongshu",
+        "keyword": "山楂",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B1%B1%E6%A5%82",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:07.295147"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "山楂片",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B1%B1%E6%A5%82%E7%89%87",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:11.156263"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "山楂糕",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B1%B1%E6%A5%82%E7%B3%95",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:15.085170"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "山楂条",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B1%B1%E6%A5%82%E6%9D%A1",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:18.878697"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "糖葫芦",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E7%B3%96%E8%91%AB%E8%8A%A6",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:22.786696"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "山楂干",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B1%B1%E6%A5%82%E5%B9%B2",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:26.475433"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "山楂球",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B1%B1%E6%A5%82%E7%90%83",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:30.247081"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "薯片",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E8%96%AF%E7%89%87",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:33.912218"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "虾条",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E8%99%BE%E6%9D%A1",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:37.737091"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "爆米花",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E7%88%86%E7%B1%B3%E8%8A%B1",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:41.537448"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "玉米片",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E7%8E%89%E7%B1%B3%E7%89%87",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:45.366583"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "薯条",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E8%96%AF%E6%9D%A1",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:49.194587"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "虾片",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E8%99%BE%E7%89%87",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:52.996602"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "饼干",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E9%A5%BC%E5%B9%B2",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:33:56.801453"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "威化",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E5%8C%96",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:34:00.575180"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "膨化",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E8%86%A8%E5%8C%96",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:34:04.251416"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "膨化食品",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E8%86%A8%E5%8C%96%E9%A3%9F%E5%93%81",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:34:08.155390"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "零食",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E9%9B%B6%E9%A3%9F",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:34:11.940725"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "追剧零食",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%BD%E5%89%A7%E9%9B%B6%E9%A3%9F",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:34:15.697604"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "办公室零食",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8A%9E%E5%85%AC%E5%AE%A4%E9%9B%B6%E9%A3%9F",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:34:19.571638"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "乐事",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%90%E4%BA%8B",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:34:23.390512"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "旺旺",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%BA%E6%97%BA",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:34:27.096366"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "好丽友",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%BD%E4%B8%BD%E5%8F%8B",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:34:30.910284"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "卫龙",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%AB%E9%BE%99",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:34:34.716915"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "三只松鼠",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%89%E5%8F%AA%E6%9D%BE%E9%BC%A0",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:34:38.523913"
+      },
+      {
+        "platform": "xiaohongshu",
+        "keyword": "良品铺子",
+        "search_url": "https://www.xiaohongshu.com/search_result?keyword=%E8%89%AF%E5%93%81%E9%93%BA%E5%AD%90",
+        "sample_notes": [],
+        "timestamp": "2026-03-06T10:34:42.335122"
+      }
+    ]
+  },
+  "weibo": {
+    "source": "weibo",
+    "fetch_time": "2026-03-06T10:34:42.466236",
+    "hot_topics": [
+      {
+        "rank": 0,
+        "keyword": "被医生咆哮塞200元母亲婉拒捐款",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551139"
+      },
+      {
+        "rank": 1,
+        "keyword": "利率下调房贷省出110万元",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551153"
+      },
+      {
+        "rank": 2,
+        "keyword": "中国将在哪些方向发力",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551155"
+      },
+      {
+        "rank": 2,
+        "keyword": "比亚迪闪充5分好9分饱3分寒",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551157"
+      },
+      {
+        "rank": 3,
+        "keyword": "建议取消学术不端人员教职或学位",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551158"
+      },
+      {
+        "rank": 4,
+        "keyword": "霸王茶姬免单",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551159"
+      },
+      {
+        "rank": 5,
+        "keyword": "戴电子手表人的统一奇怪动作",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551161"
+      },
+      {
+        "rank": 6,
+        "keyword": "重案六组",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551162"
+      },
+      {
+        "rank": 7,
+        "keyword": "凤舞九天",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551163"
+      },
+      {
+        "rank": 8,
+        "keyword": "伊朗外长拒绝与美国谈判",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551164"
+      },
+      {
+        "rank": 9,
+        "keyword": "代表建议提升环卫工人待遇",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551165"
+      },
+      {
+        "rank": 10,
+        "keyword": "特朗普在白宫接见梅西",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551167"
+      },
+      {
+        "rank": 11,
+        "keyword": "曝现在就出发4沈腾白敬亭带队",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551168"
+      },
+      {
+        "rank": 12,
+        "keyword": "伊朗称美军林肯号航母被击中后撤",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551169"
+      },
+      {
+        "rank": 13,
+        "keyword": "10万亿存量公积金如何盘活",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551170"
+      },
+      {
+        "rank": 14,
+        "keyword": "曝现在就出发4金晨被替换了",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551171"
+      },
+      {
+        "rank": 15,
+        "keyword": "人类进化没放弃头发是有原因的",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551172"
+      },
+      {
+        "rank": 16,
+        "keyword": "逐玉",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551174"
+      },
+      {
+        "rank": 17,
+        "keyword": "春假清明连休6天家长称很无奈",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551177"
+      },
+      {
+        "rank": 18,
+        "keyword": "美国国土安全部部长被解职",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551178"
+      },
+      {
+        "rank": 19,
+        "keyword": "委内瑞拉决定同美国恢复外交关系",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551179"
+      },
+      {
+        "rank": 20,
+        "keyword": "伊朗称已准备好应对美军地面入侵",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551180"
+      },
+      {
+        "rank": 21,
+        "keyword": "向涵之看秀造型",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551181"
+      },
+      {
+        "rank": 22,
+        "keyword": "伊朗称其无人机袭击林肯号航母",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551183"
+      },
+      {
+        "rank": 23,
+        "keyword": "王楚钦与小海螺",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551185"
+      },
+      {
+        "rank": 24,
+        "keyword": "李昀锐刘些宁归良辰今日开机",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551186"
+      },
+      {
+        "rank": 25,
+        "keyword": "外婆以为这样就是在送礼物了",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551187"
+      },
+      {
+        "rank": 26,
+        "keyword": "日本再次向海洋排放核污染水",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551188"
+      },
+      {
+        "rank": 27,
+        "keyword": "17岁男生发现新物种筷子蛇登上SCI",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551190"
+      },
+      {
+        "rank": 28,
+        "keyword": "建议提高农村居民育儿补贴",
+        "hot_score": 0,
+        "category": "",
+        "label": "",
+        "timestamp": "2026-03-06T10:34:42.551191"
+      }
+    ],
+    "keyword_search": [
+      {
+        "platform": "weibo",
+        "keyword": "山楂",
+        "search_url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E6%A5%82",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552062"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "山楂片",
+        "search_url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E6%A5%82%E7%89%87",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552071"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "山楂糕",
+        "search_url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E6%A5%82%E7%B3%95",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552075"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "山楂条",
+        "search_url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E6%A5%82%E6%9D%A1",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552078"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "糖葫芦",
+        "search_url": "https://s.weibo.com/weibo?q=%E7%B3%96%E8%91%AB%E8%8A%A6",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552083"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "山楂干",
+        "search_url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E6%A5%82%E5%B9%B2",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552086"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "山楂球",
+        "search_url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E6%A5%82%E7%90%83",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552089"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "薯片",
+        "search_url": "https://s.weibo.com/weibo?q=%E8%96%AF%E7%89%87",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552092"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "虾条",
+        "search_url": "https://s.weibo.com/weibo?q=%E8%99%BE%E6%9D%A1",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552094"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "爆米花",
+        "search_url": "https://s.weibo.com/weibo?q=%E7%88%86%E7%B1%B3%E8%8A%B1",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552097"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "玉米片",
+        "search_url": "https://s.weibo.com/weibo?q=%E7%8E%89%E7%B1%B3%E7%89%87",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552100"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "薯条",
+        "search_url": "https://s.weibo.com/weibo?q=%E8%96%AF%E6%9D%A1",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552102"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "虾片",
+        "search_url": "https://s.weibo.com/weibo?q=%E8%99%BE%E7%89%87",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552104"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "饼干",
+        "search_url": "https://s.weibo.com/weibo?q=%E9%A5%BC%E5%B9%B2",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552107"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "威化",
+        "search_url": "https://s.weibo.com/weibo?q=%E5%A8%81%E5%8C%96",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552110"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "膨化",
+        "search_url": "https://s.weibo.com/weibo?q=%E8%86%A8%E5%8C%96",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552112"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "膨化食品",
+        "search_url": "https://s.weibo.com/weibo?q=%E8%86%A8%E5%8C%96%E9%A3%9F%E5%93%81",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552115"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "零食",
+        "search_url": "https://s.weibo.com/weibo?q=%E9%9B%B6%E9%A3%9F",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552118"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "追剧零食",
+        "search_url": "https://s.weibo.com/weibo?q=%E8%BF%BD%E5%89%A7%E9%9B%B6%E9%A3%9F",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552121"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "办公室零食",
+        "search_url": "https://s.weibo.com/weibo?q=%E5%8A%9E%E5%85%AC%E5%AE%A4%E9%9B%B6%E9%A3%9F",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552126"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "乐事",
+        "search_url": "https://s.weibo.com/weibo?q=%E4%B9%90%E4%BA%8B",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552129"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "旺旺",
+        "search_url": "https://s.weibo.com/weibo?q=%E6%97%BA%E6%97%BA",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552131"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "好丽友",
+        "search_url": "https://s.weibo.com/weibo?q=%E5%A5%BD%E4%B8%BD%E5%8F%8B",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552134"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "卫龙",
+        "search_url": "https://s.weibo.com/weibo?q=%E5%8D%AB%E9%BE%99",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552137"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "三只松鼠",
+        "search_url": "https://s.weibo.com/weibo?q=%E4%B8%89%E5%8F%AA%E6%9D%BE%E9%BC%A0",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552140"
+      },
+      {
+        "platform": "weibo",
+        "keyword": "良品铺子",
+        "search_url": "https://s.weibo.com/weibo?q=%E8%89%AF%E5%93%81%E9%93%BA%E5%AD%90",
+        "note": "微博详细内容需要登录态，建议使用weibo-crawler库或官方API",
+        "timestamp": "2026-03-06T10:34:42.552143"
+      }
+    ]
+  }
+}

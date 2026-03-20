@@ -1,0 +1,88 @@
+{
+  "timestamp": "2026-03-02T23:48:00+08:00",
+  "cycle": "Phase 2-2",
+  "agent": "Milo/R3",
+  "task": "60g自立袋包装方案设计",
+  "output": {
+    "executive_summary": "设计60g自立袋包装方案，兼顾货架展示效果、便携性和复用价值，正面吸引儿童，背面说服家长。",
+    "package_specifications": {
+      "bag_type": "自立拉链袋",
+      "material": "PET/AL/PE三层复合",
+      "size": "120mm(宽) × 180mm(高) × 40mm(底)",
+      "capacity": "60g(约8-10支山楂棒)",
+      "features": [
+        "底部自立设计（货架展示）",
+        "可重复密封拉链（防潮保鲜）",
+        "哑光膜质感（高端触感）",
+        "圆角设计（防划伤）"
+      ],
+      "unit_cost": "¥0.45-0.55/个（含印刷）"
+    },
+    "visual_design": {
+      "front_panel": {
+        "elements": [
+          {"element": "品牌LOGO", "position": "顶部居中", "size": "20mm"},
+          {"element": "IP形象(小猪佩奇)", "position": "C位", "size": "60%面积", "note": "佩奇手持山楂棒"},
+          {"element": "产品名", "position": "IP下方", "text": "山楂棒棒", "font": "圆润卡通体"},
+          {"element": "核心卖点", "position": "底部", "text": "0添加 妈妈放心", "color": "绿色"},
+          {"element": "净含量", "position": "右下角", "text": "60g", "font": "清晰黑体"}
+        ],
+        "color_scheme": {
+          "primary": "山楂红 #E74C3C",
+          "secondary": "活力黄 #F1C40F",
+          "accent": "清新绿 #27AE60"
+        }
+      },
+      "back_panel": {
+        "elements": [
+          {"element": "配料表", "position": "上部", "highlight": "仅4种配料"},
+          {"element": "营养成分表", "position": "配料下方", "format": "GB 28050标准"},
+          {"element": "食用建议", "position": "中部", "text": "3岁以上儿童适用，每日建议1-2支"},
+          {"element": "储存条件", "position": "下部", "icon": "防潮+避光"},
+          {"element": "生产信息", "position": "底部", "barcode": "EAN-13"}
+        ],
+        "trust_signals": [
+          "清洁标签认证图标",
+          "ISO 22000认证",
+          "生产日期+追溯码"
+        ]
+      },
+      "side_panels": {
+        "left": "IP故事：佩奇和乔治的分享时光",
+        "right": "趣味知识：山楂的小秘密（QR码互动）"
+      }
+    },
+    "inner_packaging": {
+      "individual_wrap": {
+        "material": "食品级糯米纸+透明OPP袋",
+        "design": "每支独立包装，印有不同佩奇表情（收集玩法）",
+        "count": "8-10支/袋"
+      }
+    },
+    "collectibility_design": {
+      "concept": "佩奇表情收集",
+      "mechanism": "每袋8支，印有8种不同佩奇表情",
+      "engagement": "集齐8种表情可扫码兑换佩奇贴纸",
+      "marketing": ""一起收集佩奇的快乐表情！""
+    },
+    "sustainability": {
+      "material_plan": "2026年Q4升级为可降解PLA材质",
+      "recycling_info": "包装背面印刷回收指南",
+      "carbon_footprint": "小包装减少食物浪费"
+    },
+    "shelf_presence": {
+      "standing_display": "自立袋可直立陈列",
+      "hanging_option": "顶部预留圆孔（可选挂钩陈列）",
+      "stacking": "底部平整可堆叠"
+    }
+  },
+  "cost_analysis": {
+    "inner_wrap": "¥0.08/支 × 9支 = ¥0.72",
+    "outer_bag": "¥0.50",
+    "carton": "¥0.15（50袋/箱）",
+    "total_package": "¥1.37/袋",
+    "target": "控制在¥1.5以内"
+  },
+  "compliance_check": "✅ 符合GB 7718-2025标签要求",
+  "next_action": "Zoe/M2品牌定位"
+}

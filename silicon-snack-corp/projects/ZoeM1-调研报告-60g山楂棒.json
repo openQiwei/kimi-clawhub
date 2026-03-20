@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-03-02T23:35:00+08:00",
+  "cycle": "Phase 1-1",
+  "agent": "Zoe/M1",
+  "task": "60g山楂棒竞品市场调研",
+  "output": {
+    "executive_summary": "60g规格在山楂棒品类中属于中袋装，主流价格带12-18元，竞争激烈但差异化空间存在。",
+    "competitor_analysis_60g_segment": {
+      "xiaolu_lanlan": {
+        "product": "山楂水果棒",
+        "spec": "106g袋装",
+        "price": "¥8.8",
+        "price_per_100g": "¥8.3",
+        "positioning": "极致性价比",
+        "estimated_60g_equivalent": "¥5.0"
+      },
+      "jin_ye": {
+        "product": "小牛山楂棒棒糖",
+        "spec": "348g(约40支)",
+        "price": "¥28",
+        "price_per_100g": "¥8.0",
+        "unit_price": "¥0.7/支",
+        "estimated_60g_8pcs": "¥5.6",
+        "positioning": "清洁标签标杆"
+      },
+      "yida": {
+        "product": "山楂棒棒糖",
+        "spec": "袋装混合",
+        "price_range": "¥12-15/200g",
+        "price_per_100g": "¥6-7.5",
+        "estimated_60g": "¥3.6-4.5",
+        "positioning": "传统亲民"
+      },
+      "aosai": {
+        "product": "小黄人山楂棒棒糖",
+        "spec": "36支/盒",
+        "price": "¥68-90",
+        "price_per_100g": "约¥15-20",
+        "positioning": "IP联名高端"
+      }
+    },
+    "price_segment_analysis": {
+      "economy_5_8": {
+        "players": ["小鹿蓝蓝", "怡达"],
+        "strategy": "极致性价比，量贩走量",
+        "advice": "不建议进入，利润薄"
+      },
+      "mainstream_10_15": {
+        "players": ["金晔基础款", "良品铺子"],
+        "strategy": "品质+合理价格",
+        "advice": "⭐推荐进入，空间适中",
+        "recommended_price": "¥12.9-14.9"
+      },
+      "premium_15_20": {
+        "players": ["金晔六物", "奥赛小黄人"],
+        "strategy": "功能添加/IP联名",
+        "advice": "如有IP或功能，可进入",
+        "recommended_price": "¥16.9-18.9"
+      }
+    },
+    "60g_package_insights": {
+      "advantages": [
+        "比100g+大包装更便携",
+        "比小包装更具性价比",
+        "适合单次分享（2-3人）",
+        "试错成本低，易吸引新客"
+      ],
+      "challenges": [
+        "60g非标准规格，生产线需调整",
+        "消费者对大包装性价比预期更高",
+        "自立袋成本高于普通袋"
+      ],
+      "opportunity": "60g自立袋差异化明显，适合定位'精致小袋'，避开主流规格价格战"
+    },
+    "consumer_insights": {
+      "parent_perspective": [
+        "60g量适中，不用担心一次吃太多",
+        "自立袋好存放，不怕潮",
+        "希望单价别超过15元"
+      ],
+      "child_perspective": [
+        "想要可爱造型",
+        "想要独立包装可以分给朋友",
+        "喜欢酸甜味"
+      ]
+    }
+  },
+  "recommendations": {
+    "target_price": "¥13.9-15.9",
+    "positioning": "精致小袋，品质之选",
+    "key_differentiators": ["自立袋设计", "清洁标签", "可爱造型"],
+    "channel_priority": ["电商", "便利店", "母婴店"]
+  },
+  "next_action": "Milo/R1配方设计"
+}

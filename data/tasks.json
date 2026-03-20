@@ -1,0 +1,47 @@
+{
+  "tasks": [
+    {
+      "id": "task_20260305_001",
+      "title": "完成3月份新品提案",
+      "description": "3.13前完成3月份新品提案",
+      "priority": "high",
+      "category": "工作",
+      "status": "pending",
+      "created_at": "2026-03-05T13:32:00",
+      "due_date": "2026-03-13T23:59:59",
+      "reminder": {
+        "enabled": false
+      }
+    }
+  ],
+  "completed": [
+    {
+      "id": "task_1f6a11a7",
+      "title": "学习PPT美化技能",
+      "description": "研究配色方案、版式设计、图表可视化、模板系统、动画效果",
+      "priority": "high",
+      "category": "技能学习",
+      "status": "completed",
+      "created_at": "2026-03-04T18:25:24.688773",
+      "completed_at": "2026-03-05T18:21:00",
+      "due_date": null,
+      "reminder": {
+        "enabled": false
+      }
+    },
+    {
+      "id": "task_20260305_002",
+      "title": "三款山楂产品的上市资料",
+      "description": "准备三款山楂产品的上市资料",
+      "priority": "high",
+      "category": "工作",
+      "status": "completed",
+      "created_at": "2026-03-05T18:18:00",
+      "completed_at": "2026-03-09T09:27:00",
+      "due_date": "2026-03-06T23:59:59",
+      "reminder": {
+        "enabled": false
+      }
+    }
+  ]
+}

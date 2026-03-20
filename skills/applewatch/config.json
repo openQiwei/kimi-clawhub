@@ -1,0 +1,7 @@
+{
+  "device_name": "Apple Watch",
+  "iphone_ip": "",
+  "ssh_user": "",
+  "shortcuts_path": "/usr/local/bin/shortcuts",
+  "note": "请根据实际情况填写配置"
+}

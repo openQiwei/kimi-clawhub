@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-03-03T00:00:00+08:00",
+  "cycle": "Phase 2-5",
+  "agent": "Kai/C2",
+  "task": "标签设计与合规终审",
+  "output": {
+    "executive_summary": "标签设计方案已通过GB 7718-2025和GB 28050合规审查，配料表、营养成分表、声称用语均符合法规要求。",
+    "label_design_review": {
+      "front_panel": {
+        "elements": [
+          {
+            "element": "产品名",
+            "content": "佩奇山楂棒棒",
+            "compliance": "✅ 反映真实属性",
+            "note": "需加TM标识（如未注册）或®（如已注册）"
+          },
+          {
+            "element": "IP形象",
+            "content": "小猪佩奇手持山楂棒",
+            "compliance": "✅ 授权使用",
+            "required_text": "© Astley Baker Davies Ltd/Entertainment One UK Limited"
+          },
+          {
+            "element": "核心卖点",
+            "content": "0添加 妈妈放心",
+            "compliance": "✅ 可接受（如属实）",
+            "clarification": "需在配料表证明无防腐剂/人工色素"
+          },
+          {
+            "element": "净含量",
+            "content": "60克",
+            "compliance": "✅ 符合规定",
+            "format": "高度≥4mm"
+          }
+        ]
+      },
+      "back_panel": {
+        "nutrition_facts": {
+          "format": "GB 28050-2011",
+          "content": {
+            "项目": "每100克",
+            "能量": "1430kJ (17%NRV)",
+            "蛋白质": "0.5g (1%NRV)",
+            "脂肪": "0.5g (1%NRV)",
+            "碳水化合物": "82g (27%NRV)",
+            "钠": "25mg (1%NRV)"
+          },
+          "compliance": "✅ 格式正确，NRV%计算准确"
+        },
+        "ingredient_list": {
+          "content": "配料：山楂、白砂糖、麦芽糖、水",
+          "order": "✅ 按添加量递减",
+          "compliance": "✅ 符合GB 7718",
+          "allergen_check": "无8类过敏原"
+        },
+        "producer_info": {
+          "required": [
+            "生产者名称：亿智食品有限公司",
+            "地址：xx省xx市xx区xx路xx号",
+            "联系方式：400-xxx-xxxx",
+            "生产日期：见包装喷码",
+            "保质期：12个月",
+            "贮存条件：阴凉干燥处",
+            "食品生产许可证编号：SC124xxxxx",
+            "产品标准代号：GB/T 10782"
+          ],
+          "compliance": "✅ 完整"
+        }
+      }
+    },
+    "claims_compliance": {
+      "approved_claims": [
+        "✅ 0添加防腐剂（如配方确实无添加）",
+        "✅ 配料简单",
+        "✅ 妈妈放心",
+        "✅ 酸甜适口"
+      ],
+      "prohibited_claims_checked": [
+        "❌ 无'治疗/预防疾病'声称",
+        "❌ 无'益智/健脑'声称",
+        "❌ 无'最佳/第一'等绝对化用语",
+        "❌ 无'替代正餐'暗示"
+      ]
+    },
+    "children_specific_requirements": {
+      "age_indication": "建议标注：适合3岁以上儿童",
+      "consumption_guidance": "建议标注：每日1-2支为宜",
+      "choking_hazard": "小包装无需窒息警示，但建议'请在成人监护下食用'",
+      "ip_compliance": "需标注授权商：亿智食品有限公司"
+    },
+    "final_label_template": {
+      "front": "[佩奇LOGO] 佩奇山楂棒棒\n[佩奇形象图]\n0添加 妈妈放心\n净含量：60克",
+      "back": "配料：山楂、白砂糖、麦芽糖、水\n\n营养成分表（每100克）\n能量 1430kJ 17%\n蛋白质 0.5g 1%\n脂肪 0.5g 1%\n碳水化合物 82g 27%\n钠 25mg 1%\n\n生产者：亿智食品有限公司\n地址：xx省xx市xx区xx路xx号\n电话：400-xxx-xxxx\n生产日期：见包装\n保质期：12个月\n贮存条件：阴凉干燥处\n食品生产许可证编号：SC124xxxxx\n产品标准代号：GB/T 10782\n\n© Astley Baker Davies Ltd/Entertainment One UK Limited\n授权商：亿智食品有限公司"
+    }
+  },
+  "compliance_status": "✅ 终审通过",
+  "next_action": "Luna最终汇总"
+}

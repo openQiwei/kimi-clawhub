@@ -1,0 +1,126 @@
+{
+  "session_id": "BRAINSTORM-20260303-001",
+  "session_type": "包装概念头脑风暴",
+  "initiated_by": "Milo/R3",
+  "timestamp": "2026-03-03T01:35:00+08:00",
+  "participants": ["Milo/R3", "Zoe/M1", "Zoe/M2", "Kai/C2"],
+  "context": "针对竞品金晔上新及法规变更，重新设计包装策略",
+  
+  "zoe_trend_input": {
+    "market_trends": [
+      {
+        "trend": "可吸食形态爆红",
+        "evidence": "金晔吸吸乐上市即登山姆热销榜",
+        "opportunity": "我们可推出'佩奇吸吸乐'，但需差异化"
+      },
+      {
+        "trend": "功能+IP结合",
+        "evidence": "家长既关心成分又看孩子喜好",
+        "opportunity": "正面展示功能成分+IP吸引儿童"
+      },
+      {
+        "trend": "小包装精致化",
+        "evidence": "60g规格在便利店渠道增长快",
+        "opportunity": "避开金晔100g，主打60g便携"
+      }
+    ],
+    "consumer_insights": {
+      "parent_concern": "金晔无IP，孩子不够喜欢",
+      "child_desire": "想要佩奇一样的可爱包装",
+      "price_sensitivity": "¥15-18是舒适区，¥19.9略高"
+    },
+    "competitive_gap": "金晔强在功能，弱在情感连接；我们的IP优势可补位"
+  },
+  
+  "milo_concepts": [
+    {
+      "concept_id": "B-001",
+      "name": "佩奇探险吸吸乐",
+      "type": "可吸食形态",
+      "design": "自立袋+吸管设计，佩奇冒险主题",
+      "features": [
+        "袋身: 佩奇在山野探险插画",
+        "吸嘴: 佩奇头像造型",
+        "互动: 每袋附赠探险地图碎片，集齐解锁AR动画"
+      ],
+      "differentiation_vs_competitor": "IP情感+探险故事，金晔是纯功能"
+    },
+    {
+      "concept_id": "B-002",
+      "name": "双味分享吸吸袋",
+      "type": "双口味可吸食",
+      "design": "双室袋设计，可同时吸两种口味",
+      "features": [
+        "左室: 原味（佩奇粉色）",
+        "右室: 蓝莓味（乔治蓝色）",
+        "中间: 可混合调节口味比例"
+      ],
+      "differentiation_vs_competitor": "金晔单一口味，我们双味互动"
+    },
+    {
+      "concept_id": "B-003",
+      "name": "益生菌小金库",
+      "type": "功能可视化",
+      "design": "透明窗展示益生菌'小金珠'",
+      "features": [
+        "正面: 放大镜效果窗，可见益生菌颗粒",
+        "标签: '10亿个益生菌朋友在里面'",
+        "互动: 摇晃可见颗粒流动"
+      ],
+      "differentiation_vs_competitor": "功能可视化，比金晔更直观"
+    }
+  ],
+  
+  "kai_compliance_review": {
+    "real_time_check": "进行中",
+    "findings": [
+      {
+        "concept": "B-001 佩奇探险吸吸乐",
+        "check": "标签审查",
+        "status": "✅ 基本合规",
+        "notes": "警示语字体需≥3mm，益生菌需标注菌株号"
+      },
+      {
+        "concept": "B-002 双味分享吸吸袋",
+        "check": "配料表审查",
+        "status": "⚠️ 需调整",
+        "notes": "双口味需分别标注配料，或合并标注清楚比例"
+      },
+      {
+        "concept": "B-003 益生菌小金库",
+        "check": "声称审查",
+        "status": "⚠️ 需修改",
+        "notes": "'10亿个益生菌'需改为'10亿CFU'，避免误导为'10亿个细菌'"
+      }
+    ],
+    "recommendations": [
+      "所有概念需更新4月1日新规要求",
+      "益生菌声称统一使用'CFU'单位",
+      "警示语字体高度确认≥3mm",
+      "避免任何功效暗示（如'增强免疫力'）"
+    ]
+  },
+  
+  "converged_concept": {
+    "name": "佩奇益生菌探险吸吸乐",
+    "synthesis": "融合B-001的IP情感+B-003的功能可视化",
+    "final_design": {
+      "structure": "60g自立袋+吸管",
+      "front": "佩奇探险插画占60%，透明窗展示益生菌颗粒占20%",
+      "back": "配料表+营养成分+警示语（字体3.5mm）",
+      "side": "探险地图收集说明+AR扫码区"
+    },
+    "key_differentiators": [
+      "vs 金晔: IP情感连接+功能可视化",
+      "vs 市场: 60g便携规格+收集玩法"
+    ],
+    "compliance_status": "✅ 通过即时审查（按Kai建议修改后）"
+  },
+  
+  "next_steps": [
+    "Milo/R3: 制作3D效果图",
+    "Zoe/M2: 撰写产品故事",
+    "Kai/C2: 终审标签合规性",
+    "Luna: 评估上市时间表"
+  ]
+}

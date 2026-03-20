@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-03-03T00:08:31+08:00",
+  "project_id": "SNACK-20260303-31",
+  "project_name": "DHA藻油山楂软糖",
+  "initiated_by": "Luna",
+  "status": "INITIATED",
+  "requirements": {
+    "product_name": "DHA藻油山楂软糖",
+    "package_type": "80g瓶装",
+    "target_age": "3-10岁",
+    "product_category": "山楂零食",
+    "ip": "宝可梦",
+    "budget": "成本控制在8元以内",
+    "timeline": "3个月后上市"
+  },
+  "task_allocation": {
+    "phase_1_research": {
+      "duration": "24h",
+      "tasks": [
+        {"agent": "Zoe/M1", "task": "竞品市场调研", "priority": "high"},
+        {"agent": "Kai/C1", "task": "配方合规预筛查", "priority": "high"},
+        {"agent": "Milo/R1", "task": "技术可行性评估", "priority": "medium"}
+      ]
+    },
+    "phase_2_design": {
+      "duration": "48h",
+      "tasks": [
+        {"agent": "Milo/R1", "task": "配方设计", "priority": "high"},
+        {"agent": "Milo/R2", "task": "口感评估", "priority": "medium"},
+        {"agent": "Milo/R3", "task": "包装方案设计", "priority": "high"},
+        {"agent": "Zoe/M2", "task": "品牌定位", "priority": "high"},
+        {"agent": "Zoe/M3", "task": "定价策略", "priority": "medium"},
+        {"agent": "Kai/C1", "task": "配方合规确认", "priority": "high"},
+        {"agent": "Kai/C2", "task": "标签审核", "priority": "medium"}
+      ]
+    },
+    "phase_3_integration": {
+      "duration": "24h",
+      "tasks": [
+        {"agent": "Luna", "task": "方案整合与双重逻辑验证", "priority": "high"}
+      ]
+    }
+  },
+  "expected_delivery": "2026-03-06T00:08:31+08:00",
+  "compliance_check": "待执行",
+  "dual_logic_check": "待验证: 孩子喜欢 + 家长放心"
+}

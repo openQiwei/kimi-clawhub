@@ -1,0 +1,310 @@
+{
+  "project_code": "COMPETE-20260303-001",
+  "project_name": "吸吸乐竞品对标方案",
+  "target_competitor": {
+    "brand": "金晔",
+    "product": "益生菌山楂吸吸乐",
+    "spec": "100g自立袋",
+    "price": "¥19.9",
+    "channel": "山姆会员店",
+    "strengths": ["功能性强", "山姆渠道", "先发优势"],
+    "weaknesses": ["无IP", "纯功能诉求", "100g份量较大"]
+  },
+  "strategy": "三线并进，差异化突围",
+  "schemes": [
+    {
+      "scheme_id": "S-A",
+      "name": "佩奇探险吸吸乐",
+      "codename": "情感线",
+      "positioning": {
+        "tagline": "和佩奇一起，探索美味世界",
+        "target": "3-8岁儿童及家庭",
+        "core_value": "IP情感连接 + 探险故事体验"
+      },
+      "product_specs": {
+        "net_weight": "60g",
+        "form": "可吸食自立袋",
+        "package": "探险主题自立袋 + 吸管",
+        "shelf_life": "9个月"
+      },
+      "formula": {
+        "type": "经典清洁版",
+        "ingredients": [
+          {"name": "山楂原浆", "percentage": "50%", "function": "主料风味"},
+          {"name": "低聚果糖", "percentage": "20%", "function": "益生元+甜味"},
+          {"name": "麦芽糖醇", "percentage": "18%", "function": "减糖防龋"},
+          {"name": "水", "percentage": "10%", "function": "调节"},
+          {"name": "果胶", "percentage": "2%", "function": "稳定剂"}
+        ],
+        "ingredient_count": 5,
+        "sugar_reduction": "比传统配方减糖35%",
+        "features": ["清洁标签", "益生元添加", "低糖配方"]
+      },
+      "packaging_design": {
+        "outer_core": {
+          "ip_ratio": "60%",
+          "visual": "佩奇背着探险包在山野中行走，前方有彩虹和宝藏",
+          "pantone": {
+            "primary": "Pantone 189C (佩奇粉)",
+            "secondary": "Pantone 361C (探险绿)",
+            "accent": "Pantone 130C (宝藏金)"
+          },
+          "interaction": {
+            "mechanism": "探险地图收集",
+            "detail": "每袋附赠1张探险地图碎片（共8张），集齐解锁AR动画'佩奇的宝藏'",
+            "ar_feature": "扫描包装出现3D佩奇，可拍照分享"
+          }
+        },
+        "inner_core": {
+          "clean_label_position": "正面下方25%区域，白底黑字，与彩色插画形成对比",
+          "nutrition_icons": {
+            "sugar": "🍬 -35%糖",
+            "fiber": "🌾 含益生元",
+            "calorie": "🔥 60g轻负担"
+          },
+          "safety_warning": {
+            "position": "吸管口旁",
+            "text": "⚠️ 3-6岁请在成人监护下吸食",
+            "font_height": "3.5mm"
+          }
+        },
+        "structure": "60g自立袋(100×140mm)，顶部易撕口+吸管插孔，底部可自立"
+      },
+      "pricing_strategy": {
+        "retail_price": "¥15.9",
+        "promotional_price": "¥13.9",
+        "cost_structure": {
+          "cogs": "¥5.2",
+          "packaging": "¥1.4",
+          "ip_royalty": "¥0.5",
+          "total": "¥7.1"
+        },
+        "gross_margin": "55%",
+        "vs_competitor": "比金晔便宜¥4，规格更适合儿童单次食用"
+      },
+      "launch_timeline": {
+        "milestone_1": "4月1日前完成标签合规调整",
+        "milestone_2": "4月底完成配方打样",
+        "milestone_3": "5月底包装量产",
+        "launch_date": "2026年6月1日（儿童节）",
+        "rationale": "避开金晔首发期，借势儿童节营销"
+      },
+      "differentiation": {
+        "vs_competitor": [
+          "✅ 小猪佩奇IP情感连接，金晔无IP",
+          "✅ 60g便携规格，金晔100g较大",
+          "✅ ¥15.9更亲民，金晔¥19.9",
+          "✅ 探险故事+AR互动，金晔纯功能"
+        ],
+        "risks": ["益生菌功能弱于金晔", "需消费者教育AR玩法"],
+        "mitigation": ["强调益生元替代", "线下试吃演示AR"]
+      }
+    },
+
+    {
+      "scheme_id": "S-B",
+      "name": "双味分享吸吸袋",
+      "codename": "创新线",
+      "positioning": {
+        "tagline": "两种美味，一袋分享",
+        "target": "5-12岁儿童（社交场景）",
+        "core_value": "创新双室设计 + 分享教育"
+      },
+      "product_specs": {
+        "net_weight": "80g（左室40g+右室40g）",
+        "form": "双室可吸食袋",
+        "package": "双室分隔袋 + 双吸管",
+        "shelf_life": "12个月"
+      },
+      "formula": {
+        "type": "双口味组合",
+        "chamber_left": {
+          "name": "原味（佩奇粉）",
+          "ingredients": "山楂、白砂糖、麦芽糖、水"
+        },
+        "chamber_right": {
+          "name": "蓝莓味（乔治蓝）",
+          "ingredients": "山楂、蓝莓汁、白砂糖、麦芽糖、水"
+        },
+        "innovation": "中间可调节隔膜，可单喝也可混合",
+        "features": ["双口味体验", "分享场景", "互动玩法"]
+      },
+      "packaging_design": {
+        "outer_core": {
+          "ip_ratio": "55%",
+          "visual": "左半粉色佩奇 + 右半蓝色乔治，中间握手图案",
+          "pantone": {
+            "left": "Pantone 189C (佩奇粉)",
+            "right": "Pantone 298C (乔治蓝)",
+            "center": "Pantone White"
+          },
+          "interaction": {
+            "mechanism": "双味混合实验",
+            "detail": "左原味+右蓝莓，可调节混合比例，创造渐变口味",
+            "sharing_prompt": "包装上印'和好朋友一人一边'"
+          }
+        },
+        "inner_core": {
+          "clean_label_position": "背面中央，双室配料分别标注",
+          "nutrition_icons": {
+            "sharing": "🤝 分享装设计",
+            "natural": "🫐 真实蓝莓汁",
+            "variety": "🎨 一袋两种口味"
+          },
+          "safety_warning": {
+            "position": "两侧吸嘴旁",
+            "text": "⚠️ 请撕开小口慢慢吸食，避免呛咳",
+            "font_height": "3.5mm"
+          }
+        },
+        "structure": "双室扁袋(180×120mm)，中间热封分隔，两侧各一个吸嘴"
+      },
+      "pricing_strategy": {
+        "retail_price": "¥16.9",
+        "promotional_price": "¥14.9",
+        "cost_structure": {
+          "cogs": "¥6.0",
+          "packaging": "¥1.8",
+          "ip_royalty": "¥0.6",
+          "total": "¥8.4"
+        },
+        "gross_margin": "50%",
+        "vs_competitor": "双口味创新，价格相近但体验独特"
+      },
+      "launch_timeline": {
+        "milestone_1": "4月完成双室袋工艺研发",
+        "milestone_2": "5月完成稳定性测试",
+        "milestone_3": "6月小批量试产",
+        "launch_date": "2026年7月（暑假）",
+        "rationale": "暑假社交场景多，适合分享装推广"
+      },
+      "differentiation": {
+        "vs_competitor": [
+          "✅ 独创双室设计，市场唯一",
+          "✅ 社交分享属性强",
+          "✅ 口味可调，互动体验",
+          "✅ 教育意义：学会分享"
+        ],
+        "risks": ["双室袋工艺复杂，成本高", "消费者可能不理解玩法"],
+        "mitigation": ["先小规模测试", "包装上有玩法图示"]
+      }
+    },
+
+    {
+      "scheme_id": "S-C",
+      "name": "益生菌小金库",
+      "codename": "功能线",
+      "positioning": {
+        "tagline": "看得见的好菌群",
+        "target": "注重健康的家长（3-10岁儿童）",
+        "core_value": "功能可视化 + 科技信任感"
+      },
+      "product_specs": {
+        "net_weight": "60g",
+        "form": "可吸食自立袋",
+        "package": "透明窗展示型自立袋",
+        "shelf_life": "9个月（益生菌活性）"
+      },
+      "formula": {
+        "type": "强功能版",
+        "ingredients": [
+          {"name": "山楂原浆", "percentage": "45%"},
+          {"name": "低聚果糖", "percentage": "15%", "function": "益生元"},
+          {"name": "益生菌微囊", "percentage": "10%", "strain": "乳双歧杆菌HN019", "cfu": "10^9 CFU/袋", "visible": true},
+          {"name": "麦芽糖醇", "percentage": "20%"},
+          {"name": "水", "percentage": "8%"},
+          {"name": "果胶", "percentage": "2%"}
+        ],
+        "innovation": "益生菌微囊技术，金色颗粒肉眼可见",
+        "features": ["10亿CFU活性益生菌", "微囊可视化", "清洁标签"]
+      },
+      "packaging_design": {
+        "outer_core": {
+          "ip_ratio": "50%",
+          "visual": "透明窗占据正面40%，可见金色益生菌微囊，周围佩奇手持放大镜观察",
+          "pantone": {
+            "primary": "Pantone 7549C (科技金)",
+            "secondary": "Pantone 189C (佩奇粉)",
+            "transparent": "高透PET窗"
+          },
+          "interaction": {
+            "mechanism": "科学家佩奇实验室",
+            "detail": "扫描包装进入'佩奇实验室'AR，看益生菌放大1000倍的样子",
+            "education": "包装背面有'益生菌小知识'科普"
+          }
+        },
+        "inner_core": {
+          "clean_label_position": "正面下方，透明窗下方白底区域",
+          "nutrition_icons": {
+            "probiotic": "🔬 10^9 CFU乳双歧杆菌HN019",
+            "visible": "👁️ 看得见的益生菌",
+            "active": "⏱️ 保质期末活菌数≥10^6 CFU/g"
+          },
+          "safety_warning": {
+            "position": "透明窗下方",
+            "text": "⚠️ 含活性益生菌，3岁以下请咨询医生",
+            "font_height": "3.5mm",
+            "note": "符合新规要求，不暗示功效"
+          }
+        },
+        "structure": "前透明窗自立袋(100×140mm)，透明窗40%面积展示内容物，后部印刷"
+      },
+      "pricing_strategy": {
+        "retail_price": "¥19.9",
+        "promotional_price": "¥17.9",
+        "cost_structure": {
+          "cogs": "¥6.5",
+          "packaging": "¥1.6",
+          "ip_royalty": "¥0.6",
+          "probiotic": "¥1.2",
+          "total": "¥9.9"
+        },
+        "gross_margin": "50%",
+        "vs_competitor": "与金晔同价，但功能可视化+IP加持"
+      },
+      "launch_timeline": {
+        "milestone_1": "4月完成益生菌微囊稳定性测试",
+        "milestone_2": "5月完成透明窗包装设计",
+        "milestone_3": "6月量产准备",
+        "launch_date": "2026年8月（开学季）",
+        "rationale": "开学季家长关注孩子健康，功能型产品好推广"
+      },
+      "differentiation": {
+        "vs_competitor": [
+          "✅ 益生菌微囊可视化，金晔不可见",
+          "✅ 小猪佩奇IP，增强孩子接受度",
+          "✅ 科普教育属性，家长更信任",
+          "✅ 同价位但附加值更高"
+        ],
+        "risks": ["益生菌成本高", "透明窗对光敏感"],
+        "mitigation": ["高端定价支撑成本", "避光材料+短保策略"]
+      }
+    }
+  ],
+  
+  "comparison_matrix": {
+    "dimensions": ["定位", "规格", "价格", "差异化", "上市时间", "风险等级"],
+    "schemes": {
+      "S-A_情感线": ["IP情感", "60g", "¥15.9", "故事+AR", "6月", "低"],
+      "S-B_创新线": ["形态创新", "80g", "¥16.9", "双室设计", "7月", "中"],
+      "S-C_功能线": ["功能可视", "60g", "¥19.9", "透明窗+科技", "8月", "中"]
+    }
+  },
+  
+  "recommendation": {
+    "primary": "S-A 佩奇探险吸吸乐",
+    "rationale": "风险最低，IP优势最明显，价格竞争力强，可快速上市",
+    "secondary": "S-C 益生菌小金库",
+    "rationale": "直接与金晔竞争，功能可视化是差异化利器",
+    "experimental": "S-B 双味分享吸吸袋",
+    "rationale": "创新度高，可作为副线测试市场反应"
+  },
+  
+  "next_steps": [
+    "1. 用户确认主推方案",
+    "2. Kai/C1完成选定方案合规终审",
+    "3. Milo/R1启动配方打样",
+    "4. Milo/R3制作包装效果图",
+    "5. Zoe/M3制定上市营销计划"
+  ]
+}

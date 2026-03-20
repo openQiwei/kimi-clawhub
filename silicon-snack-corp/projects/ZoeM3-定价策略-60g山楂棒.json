@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-03-02T23:56:00+08:00",
+  "cycle": "Phase 2-4",
+  "agent": "Zoe/M3",
+  "task": "60g规格定价策略",
+  "output": {
+    "executive_summary": "基于竞品分析和成本结构，建议零售价¥14.9，渠道供货价¥8.5，毛利率约43%，兼顾竞争力与利润空间。",
+    "cost_structure": {
+      "raw_materials": "¥2.8/袋（山楂原浆+糖+辅料）",
+      "packaging": "¥1.37/袋（内包+自立袋+外箱）",
+      "production": "¥0.6/袋（人工+能耗+折旧）",
+      "ip_royalty": "¥0.5/袋（小猪佩奇授权费）",
+      "quality_control": "¥0.1/袋（检测+留样）",
+      "total_cog": "¥5.37/袋",
+      "target_cog_rate": "≤40%"
+    },
+    "pricing_strategy": {
+      "manufacturer_price": "¥8.5/袋",
+      "suggested_retail_price": "¥14.9/袋",
+      "promotional_price": "¥12.9/袋（活动价）",
+      "bundle_price": "¥39.9/3袋（均价¥13.3）"
+    },
+    "channel_margin_analysis": {
+      "ecommerce_direct": {
+        "retail_price": "¥14.9",
+        "platform_fee": "¥2.24（15%）",
+        "logistics": "¥1.5",
+        "net_revenue": "¥10.66",
+        "gross_profit": "¥5.29",
+        "margin": "49.6%"
+      },
+      "distributor": {
+        "retail_price": "¥14.9",
+        "retailer_margin": "25%",
+        "distributor_margin": "15%",
+        "manufacturer_price": "¥8.5",
+        "gross_profit": "¥3.13",
+        "margin": "36.8%"
+      },
+      "convenience_store": {
+        "retail_price": "¥16.9（便利店溢价）",
+        "manufacturer_price": "¥8.5",
+        "retailer_margin": "49.7%",
+        "channel_attractiveness": "高"
+      }
+    },
+    "competitive_pricing": {
+      "xiaolu_lanlan_106g": "¥8.8（¥8.3/100g）",
+      "jin_ye_348g": "¥28（¥8.0/100g）",
+      "our_product_60g": "¥14.9（¥24.8/100g）",
+      "premium_vs_economy": "我们定位中高端，溢价合理"
+    },
+    "price_psychology": {
+      "ending": "9结尾（14.9感觉比15便宜）",
+      "affordability": "低于15元心理门槛",
+      "value_perception": "60g+佩奇IP+清洁标签支撑14.9价格"
+    },
+    "promotion_calendar": {
+      "new_launch": "买一送一（试吃装）",
+      "618": "满39减10（3袋¥34.7）",
+      "double_11": "第2件半价（2袋¥22.4）",
+      "childrens_day": "礼盒装（4袋¥49.9）"
+    },
+    "profit_projection": {
+      "monthly_volume_10k": {
+        "revenue": "¥85,000",
+        "cogs": "¥53,700",
+        "gross_profit": "¥31,300",
+        "gross_margin": "36.8%"
+      },
+      "monthly_volume_50k": {
+        "revenue": "¥425,000",
+        "cogs": "¥268,500",
+        "gross_profit": "¥156,500",
+        "gross_margin": "36.8%"
+      }
+    }
+  },
+  "next_action": "Kai/C2标签合规终审"
+}

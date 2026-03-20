@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "template_name": "Packaging Design Document",
+    "version": "1.0",
+    "for_agent": "Milo/R3"
+  },
+  "timestamp": "{{CURRENT_TIMESTAMP}}",
+  "agent": "Milo/R3",
+  "task": "包装方案设计 - {{PRODUCT_NAME}}",
+  "output": {
+    "executive_summary": "",
+    "package_specifications": {
+      "bag_type": "",
+      "material": "",
+      "size": "",
+      "capacity": "",
+      "features": [],
+      "unit_cost": ""
+    },
+    "visual_design": {
+      "front_panel": {
+        "elements": [],
+        "color_scheme": {
+          "primary": "",
+          "secondary": "",
+          "accent": ""
+        },
+        "typography": {
+          "product_name": "",
+          "font": "",
+          "slogan": ""
+        }
+      },
+      "back_panel": {
+        "elements": [],
+        "trust_signals": []
+      },
+      "side_panels": {
+        "left": "",
+        "right": ""
+      }
+    },
+    "inner_packaging": {
+      "individual_wrap": {
+        "material": "",
+        "design": "",
+        "count": 0
+      }
+    },
+    "collectibility_design": {
+      "concept": "",
+      "mechanism": "",
+      "engagement": ""
+    },
+    "shelf_presence": {
+      "standing_display": "",
+      "hanging_option": "",
+      "stacking": ""
+    }
+  },
+  "cost_analysis": {
+    "inner_wrap": "",
+    "outer_bag": "",
+    "carton": "",
+    "total_package": "",
+    "target": ""
+  },
+  "compliance_check": "待确认",
+  "next_action": ""
+}

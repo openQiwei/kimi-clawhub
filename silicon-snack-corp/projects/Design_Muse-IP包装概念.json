@@ -1,0 +1,238 @@
+{
+  "agent": "Design_Muse",
+  "task": "IP包装概念设计",
+  "timestamp": "2026-03-02T23:50:00+08:00",
+  "concepts": [
+    {
+      "concept_id": "DM-001",
+      "name": "佩奇家庭分享罐",
+      "ip": "小猪佩奇",
+      "product": "山楂棒 60g",
+      "outer_core": {
+        "ip_ratio": "65%",
+        "visual_description": "佩奇全家四口环绕圆形开窗罐装",
+        "pantone_colors": {
+          "primary": "Pantone 189C (佩奇粉)",
+          "secondary": "Pantone 297C (天空蓝)",
+          "accent": "Pantone 361C (草地绿)"
+        },
+        "interaction_mechanism": {
+          "type": "家庭角色收集",
+          "detail": "4种罐身设计分别对应佩奇/乔治/猪爸爸/猪妈妈，集齐4罐解锁全家福AR合影",
+          "ar_feature": "扫描罐身出现佩奇一家3D动画，可录制分享视频"
+        }
+      },
+      "inner_core": {
+        "clean_label_position": "罐身正面下方30%区域，白底黑字，与彩色IP区域形成对比",
+        "nutrition_iconography": {
+          "fiber": "🍎 = 1.5个苹果纤维",
+          "sugar": "🍬 比传统山楂糖少30%",
+          "calorie": "🔥 1支 = 1/3个苹果热量"
+        },
+        "safety_warnings": {
+          "icon": "👨‍👩‍👧‍👦",
+          "text": "3-6岁儿童请在成人监护下食用",
+          "position": "罐盖顶部醒目位置"
+        }
+      },
+      "rendering_3d": {
+        "front_view": "圆柱形透明PET罐(直径80mm×高120mm)，正面65%面积被佩奇一家插画覆盖，佩奇和乔治在上方挥手，猪爸爸妈妈在两侧微笑。中央圆形开窗(直径50mm)展示内部山楂棒。罐身下半部白色区域印有清洁标签。",
+        "side_view": "左侧面：猪爸爸手持工具图案+产品故事文案'猪爸爸最爱的下午茶'。右侧面：营养成分图标化展示+配料表。罐盖顶部：佩奇头像浮雕+安全警示语。",
+        "top_view": "罐盖为旋盖设计，顶部中央佩奇头像浮雕(直径40mm)，周围环绕文字'请在成人监护下食用'，边缘有防滑纹路。"
+      },
+      "shelf_impact": {
+        "environment": "便利店货架/收银台糖果区",
+        "visual_effect": "圆形罐装在方形袋装竞品中跳脱而出，透明开窗展示实物增加信任，65%粉色IP区域在3米外即可识别",
+        "lighting": "透明罐身在灯光下产生通透感，吸引目光停留",
+        "differentiation": "唯一圆形罐装设计，货架陈列形成视觉焦点"
+      },
+      "cost_analysis": {
+        "base_packaging": "¥0.80/袋(普通自立袋)",
+        "this_design": "¥1.85/罐(PET罐+旋盖+浮雕)",
+        "premium": "+¥1.05 (+131%)",
+        "justification": "罐装可重复使用，消费者 perceived value 高，可支撑¥19.9定价(vs ¥14.9袋装)"
+      },
+      "dual_logic_assessment": {
+        "child_excitement": {
+          "points": [
+            "佩奇全家形象超可爱，想要全部4款",
+            "透明罐身可以看到里面的山楂棒",
+            "AR功能可以和朋友分享佩奇的动画",
+            "罐子可以当笔筒/存钱罐 reuse"
+          ],
+          "excitement_score": "9.5/10",
+          "viral_potential": "高(AR分享驱动)"
+        },
+        "parent_trust": {
+          "points": [
+            "透明开窗直接看到产品，无隐藏",
+            "清洁标签在正面下方，配料一目了然",
+            "营养图标化，快速理解健康价值",
+            "罐装密封性好，不易受潮",
+            "顶部安全警示醒目"
+          ],
+          "trust_score": "9/10",
+          "purchase_driver": "高(信任+复用价值)"
+        }
+      },
+      "recommendation": "★★★★★ 首推方案，差异化强，适合作为旗舰产品"
+    },
+
+    {
+      "concept_id": "DM-002",
+      "name": "小马宝莉友谊双支装",
+      "ip": "小马宝莉",
+      "product": "山楂棒 2支装×3袋",
+      "outer_core": {
+        "ip_ratio": "55%",
+        "visual_description": "双开窗展示两支不同颜色山楂棒，紫悦和云宝分别守护两侧",
+        "pantone_colors": {
+          "primary": "Pantone Violet 7677C (紫悦紫)",
+          "secondary": "Pantone 2995C (云宝蓝)",
+          "gradient": "彩虹七色渐变背景"
+        },
+        "interaction_mechanism": {
+          "type": "友谊匹配收集",
+          "detail": "每袋内含2支不同口味/颜色山楂棒(如紫悦蓝莓+云宝原味)，包装上印有小马友谊贴士，两袋可拼成完整友谊场景",
+          "collectible": "6种小马组合，集齐可拼成彩虹友谊墙"
+        }
+      },
+      "inner_core": {
+        "clean_label_position": "包装背面中央，友谊小贴士下方，粉色底色白字",
+        "nutrition_iconography": {
+          "fiber": "🌈 = 2个苹果纤维",
+          "sharing": "🤝 分享装：和朋友一人一支",
+          "natural": "🍃 0添加人工色素，颜色来自天然果蔬"
+        },
+        "safety_warnings": {
+          "icon": "💖",
+          "text": "3岁以下请切成小块食用",
+          "position": "包装底部，友谊徽章旁边"
+        }
+      },
+      "rendering_3d": {
+        "front_view": "扁平长方形袋(140mm×100mm)，正面中央两个并排的椭圆形开窗(各40mm×60mm)，分别展示紫色和蓝色山楂棒。左侧紫悦形象(占25%)，右侧云宝形象(占25%)，中间上方彩虹连接两者。开窗下方金色丝带印着'友谊魔法'。",
+        "side_view": "左侧面：紫悦可爱标记+友谊贴士'真正的朋友懂得分享'。右侧面：云宝可爱标记+配料表(天然果蔬着色)。底部：6小马头像缩略图，提示收集玩法。",
+        "top_view": "袋顶部为可重复密封拉链，拉链头做成小马可爱标记形状。袋顶印刷'打开友谊的魔法'。"
+      },
+      "shelf_impact": {
+        "environment": "便利店/学校周边店/母婴店",
+        "visual_effect": "双开窗设计在货架上形成'眼睛'效果，吸引注意。彩虹渐变色彩在众多包装中最为亮眼。",
+        "emotional_connection": "'分享装'概念直击家长'教孩子分享'的教育需求",
+        "gift_potential": "适合作为小朋友之间的礼物"
+      },
+      "cost_analysis": {
+        "base_packaging": "¥0.80/袋",
+        "this_design": "¥1.20/袋(双开窗+特殊拉链头)",
+        "premium": "+¥0.40 (+50%)",
+        "justification": "双支装定价¥9.9(vs单支¥5.9)，实际ASP提升，包装成本占比可接受"
+      },
+      "dual_logic_assessment": {
+        "child_excitement": {
+          "points": [
+            "两种颜色山楂棒像紫悦和云宝的颜色",
+            "可以和朋友分享，一支给自己一支给朋友",
+            "收集6种小马组合好有成就感",
+            "彩虹颜色超漂亮"
+          ],
+          "excitement_score": "9/10",
+          "viral_potential": "高(社交分享场景)"
+        },
+        "parent_trust": {
+          "points": [
+            "分享装设计引导孩子学会分享",
+            "天然果蔬着色，不是人工色素",
+            "清洁标签清楚",
+            "小份量控制(2支刚好)"
+          ],
+          "trust_score": "8.5/10",
+          "purchase_driver": "高(教育价值+安全)"
+        }
+      },
+      "recommendation": "★★★★☆ 适合女孩市场，社交属性强，建议作为副线产品"
+    },
+
+    {
+      "concept_id": "DM-003",
+      "name": "宝可梦精灵球收纳盒",
+      "ip": "宝可梦",
+      "product": "膨化零食球 50g",
+      "outer_core": {
+        "ip_ratio": "70%",
+        "visual_description": "完整精灵球造型收纳盒，上半红下半白，中央黑色按钮",
+        "pantone_colors": {
+          "top_half": "Pantone 186C (精灵球红)",
+          "bottom_half": "Pantone White",
+          "center_band": "Pantone Black 6C",
+          "button": "Pantone Cool Gray 11C"
+        },
+        "interaction_mechanism": {
+          "type": "进化收集",
+          "detail": "每盒内含3颗膨化球+1张宝可梦卡片，卡片分为普通/稀有/超稀有三级，集齐同一宝可梦3个等级可'进化'兑换限定款",
+          "mechanical_feature": "中央按钮可按压，按下后盒盖弹开(模拟精灵球打开)，内置音效模块(可选配)"
+        }
+      },
+      "inner_core": {
+        "clean_label_position": "盒底白色区域，红色警示框强调",
+        "nutrition_iconography": {
+          "protein": "💪 = 1个鸡蛋蛋白质",
+          "whole_grain": "🌾 全麦膨化，非油炸",
+          "portion": "📦 1盒 = 1次份量控制"
+        },
+        "safety_warnings": {
+          "icon": "⚠️",
+          "text": "此为食品包装，不可投掷。内含小零件(卡片)，3岁以下不适用",
+          "position": "盒身正面中央按钮下方，红色背景白字"
+        }
+      },
+      "rendering_3d": {
+        "front_view": "标准精灵球造型(直径100mm)，上半部红色高光漆面，下半部白色哑光，中央黑色腰带(宽15mm)，中央灰色按钮(直径30mm，可按压)。按钮下方红色警示条印有安全提示。",
+        "side_view": "侧面展示球体弧度，左侧印有大皮卡丘剪影，右侧印有产品信息。盒体由两个半球组成，中间开合线隐藏在中部黑带中。",
+        "top_view": "顶部为红色半球，光滑反光效果。底部为白色半球，印有配料表、营养成分、生产信息。底部有防滑垫设计。"
+      },
+      "shelf_impact": {
+        "environment": "便利店收银台/玩具区/零食区",
+        "visual_effect": "精灵球造型在货架上极具冲击力，即使放在最高层也能被一眼识别。70%IP占比确保宝可梦粉丝立即产生共鸣。",
+        "play_value": "盒子本身就是玩具，可重复使用收纳小物件",
+        "safety_emphasis": "正面安全警示明确区分'食品'与'玩具'，避免误食风险"
+      },
+      "cost_analysis": {
+        "base_packaging": "¥0.60/袋",
+        "this_design": "¥2.50/盒(ABS塑料+电子元件+印刷)",
+        "premium": "+¥1.90 (+317%)",
+        "justification": "玩具属性支撑¥29.9定价，盒子复用价值高，收藏属性强。限量款可溢价至¥39.9"
+      },
+      "dual_logic_assessment": {
+        "child_excitement": {
+          "points": [
+            "真正的精灵球！可以打开！",
+            "里面可能抽中超稀有卡片",
+            "按钮可以按，像真的精灵球",
+            "盒子可以装其他宝贝",
+            "和动画片里一模一样"
+          ],
+          "excitement_score": "10/10",
+          "viral_potential": "极高(玩具+食品双重属性)"
+        },
+        "parent_trust": {
+          "points": [
+            "明确标识'此为食品包装'，不会混淆",
+            "营养成分强调全麦+非油炸",
+            "份量控制(1盒50g)",
+            "盒子可复用，减少浪费",
+            "3岁以下警示清晰"
+          ],
+          "trust_score": "8/10",
+          "purchase_driver": "高(孩子强烈需求+安全明确)"
+        }
+      },
+      "recommendation": "★★★★★ 爆款潜力，建议作为形象产品，限量发售制造话题"
+    }
+  ],
+  "summary": {
+    "pig_family": "DM-001 佩奇家庭分享罐 - 温馨家庭场景，AR互动",
+    "pony_friendship": "DM-002 小马宝莉友谊双支装 - 分享教育，彩虹渐变",
+    "pokemon_collectible": "DM-003 宝可梦精灵球收纳盒 - 收藏玩具，高溢价"
+  },
+  "strategic_recommendation": "三线并行：佩奇款走量(家庭消费)、宝可梦款打品牌(限量爆款)、小马宝莉款切细分市场(女孩社交)"
+}

@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-03-02T23:02:00+08:00",
+  "cycle": 3,
+  "agent": "Kai/C2",
+  "skill_module": "标签合规-营养成分声称",
+  "knowledge_base": {
+    "standard": "GB 28050-2011 预包装食品营养标签通则",
+    "core_components": {
+      "nutrition_facts_table": {
+        "mandatory_items": ["能量", "蛋白质", "脂肪", "碳水化合物", "钠"],
+        "optional_items": ["糖", "膳食纤维", "维生素", "矿物质"],
+        "format": "每100g（或每份）含量 + NRV%",
+        "rounding_rules": {
+          "能量": "整数",
+          "蛋白质": "0.1g",
+          "脂肪": "0.1g",
+          "碳水化合物": "0.1g",
+          "钠": "1mg"
+        }
+      }
+    },
+    "nutrient_content_claims": {
+      "sugar": {
+        "free": {"threshold": "≤0.5g/100g", "claim": "无糖", "note": "罕见于山楂类"},
+        "low": {"threshold": "≤5g/100g", "claim": "低糖", "note": "可实现目标"},
+        "reduced": {"threshold": "比参考食品少25%", "claim": "减糖", "note": "需标注参考值"}
+      },
+      "dietary_fiber": {
+        "source": {"threshold": "≥3g/100g", "claim": "含有膳食纤维"},
+        "high": {"threshold": "≥6g/100g", "claim": "高膳食纤维/富含膳食纤维"}
+      },
+      "calcium": {
+        "source": {"threshold": "≥15%NRV/100g", "claim": "钙来源"},
+        "high": {"threshold": "≥30%NRV/100g", "claim": "高钙/富含钙"},
+        "calculation": "NRV钙=800mg，高钙需≥240mg/100g"
+      },
+      "probiotics": {
+        "claim_allowed": "含活性益生菌",
+        "claim_prohibited": ["调节肠道", "增强免疫力", "改善消化"],
+        "requirement": "保质期末活菌数≥10^6 CFU/g(mL)"
+      }
+    },
+    "prohibited_claims": {
+      "absolute_prohibition": [
+        "治疗、预防疾病（如'预防感冒'）",
+        "保健功能（非保健食品）",
+        "益智、健脑（无充分科学依据）",
+        "最佳、第一、国家级等绝对化用语",
+        "暗示可替代母乳（0-6月龄）"
+      ],
+      "children_specific": [
+        "促进身高增长（无依据）",
+        "提高智商/记忆力（无依据）",
+        "替代正餐",
+        "医生推荐（除非有证明）"
+      ]
+    },
+    "children_snack_best_practices": {
+      "positive_claims": [
+        "✅ '配料简单，妈妈放心'",
+        "✅ '酸甜适口，孩子爱吃'",
+        "✅ '独立包装，方便携带'",
+        "✅ '0防腐剂/0人工色素'（如属实）",
+        "✅ '每袋含10亿活性益生菌'（如有检测报告）"
+      ],
+      "label_layout": {
+        "front_panel": "产品名+IP形象+核心卖点（简短）",
+        "back_panel": "配料表+营养成分表+过敏原+生产者信息",
+        "side_panel": "食用建议+储存条件+警示语"
+      }
+    },
+    "compliance_workflow": [
+      "步骤1: 确认配方中所有营养成分含量",
+      "步骤2: 计算每100g营养成分值",
+      "步骤3: 设计营养成分表格式",
+      "步骤4: 审查所有声称用语合规性",
+      "步骤5: 检查是否有禁止内容",
+      "步骤6: 送第三方检测验证数值",
+      "步骤7: 最终标签审核"
+    ]
+  },
+  "compliance_tag": "已通过Kai验证",
+  "next_action": "周期04: Kai/C3质检体系学习",
+  "status": "COMPLETED",
+  "learning_duration": "25分钟",
+  "cache_priority": "HIGH"
+}

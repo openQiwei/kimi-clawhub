@@ -1,0 +1,112 @@
+{
+  "timestamp": "2026-03-02T23:42:00+08:00",
+  "cycle": "Phase 2-1",
+  "agent": "Milo/R1",
+  "task": "60g山楂棒配方设计",
+  "output": {
+    "executive_summary": "设计三款60g山楂棒配方方案：经典版、益生菌版、药食同源版，满足不同定位需求。",
+    "formula_options": {
+      "option_a_classic": {
+        "name": "经典山楂棒",
+        "positioning": "清洁标签入门款",
+        "ingredients": [
+          {"name": "山楂原浆", "percentage": "55%", "function": "主料，提供风味"},
+          {"name": "白砂糖", "percentage": "25%", "function": "甜味剂，防腐"},
+          {"name": "麦芽糖", "percentage": "15%", "function": "甜味，增稠"},
+          {"name": "水", "percentage": "5%", "function": "调节稠度"}
+        ],
+        "ingredient_count": 4,
+        "nutrition_per_100g": {
+          "energy": "1430kJ",
+          "protein": "0.5g",
+          "fat": "0.5g",
+          "carbohydrates": "82g",
+          "sodium": "25mg"
+        },
+        "shelf_life": "12个月",
+        "storage": "阴凉干燥处",
+        "cost_estimate": "¥2.8-3.2/袋",
+        "advantages": ["配料极简", "成本可控", "大众接受度高"],
+        "disadvantages": ["无差异化", "利润空间有限"]
+      },
+      "option_b_probiotic": {
+        "name": "益生菌山楂棒",
+        "positioning": "功能型健康款",
+        "ingredients": [
+          {"name": "山楂原浆", "percentage": "50%"},
+          {"name": "低聚果糖(FOS)", "percentage": "20%", "function": "益生元+甜味"},
+          {"name": "麦芽糖醇", "percentage": "15%", "function": "减糖，防龋齿"},
+          {"name": "水", "percentage": "10%"},
+          {"name": "益生菌粉", "percentage": "5%", "function": "乳双歧杆菌HN019", "cfu": "10^9 CFU/袋"}
+        ],
+        "ingredient_count": 5,
+        "nutrition_per_100g": {
+          "energy": "1200kJ",
+          "protein": "0.8g",
+          "fat": "0.5g",
+          "carbohydrates": "68g",
+          "dietary_fiber": "8g",
+          "sodium": "20mg"
+        },
+        "functional_claims": ["含有活性益生菌", "膳食纤维来源"],
+        "shelf_life": "9个月（益生菌活性）",
+        "storage": "阴凉干燥处，建议冷藏",
+        "cost_estimate": "¥4.5-5.0/袋",
+        "advantages": ["功能性差异化", "可卖溢价", "健康概念强"],
+        "disadvantages": ["成本较高", "保质期较短", "需冷链配合"]
+      },
+      "option_c_herbal": {
+        "name": "六物山楂棒",
+        "positioning": "药食同源高端款",
+        "ingredients": [
+          {"name": "山楂原浆", "percentage": "45%"},
+          {"name": "六物粉", "percentage": "15%", "composition": "鸡内金+山药+茯苓+陈皮+麦芽+红枣"},
+          {"name": "麦芽糖", "percentage": "20%"},
+          {"name": "白砂糖", "percentage": "15%"},
+          {"name": "水", "percentage": "5%"}
+        ],
+        "ingredient_count": 5,
+        "nutrition_per_100g": {
+          "energy": "1380kJ",
+          "protein": "1.2g",
+          "fat": "0.8g",
+          "carbohydrates": "78g",
+          "sodium": "30mg"
+        },
+        "traditional_chinese_medicine": "健脾开胃概念",
+        "shelf_life": "12个月",
+        "storage": "阴凉干燥处",
+        "cost_estimate": "¥3.8-4.2/袋",
+        "advantages": ["差异化明显", "药食同源趋势", "可讲故事"],
+        "disadvantages": ["口味可能特殊", "消费者教育成本高"]
+      }
+    },
+    "recommendation": {
+      "primary": "option_a_classic",
+      "reason": "60g自立袋作为新品试水，建议先推经典版验证市场，后续迭代功能版",
+      "launch_sequence": [
+        "第一阶段：经典版（建立基础）",
+        "第二阶段：益生菌版（功能升级）",
+        "第三阶段：六物版（差异化高端）"
+      ]
+    },
+    "process_flow": {
+      "steps": [
+        "原料验收：山楂原浆检测",
+        "配料混合：精确计量",
+        "煮制浓缩：85°C 30分钟",
+        "成型：模具浇注",
+        "烘烤：60°C低温烘干4小时",
+        "冷却：室温冷却2小时",
+        "包装：单支包装+60g自立袋",
+        "质检：出厂检验"
+      ],
+      "key_control_points": [
+        "糖度≥65%（天然防腐）",
+        "水分≤18%（口感+保质期）",
+        "成型温度控制（防变形）"
+      ]
+    }
+  },
+  "next_action": "Milo/R3包装方案设计"
+}

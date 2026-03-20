@@ -1,0 +1,105 @@
+{
+  "timestamp": "2026-03-02T23:52:00+08:00",
+  "cycle": "Phase 2-3",
+  "agent": "Zoe/M2",
+  "task": "产品定位与卖点提炼",
+  "output": {
+    "executive_summary": "定位为'精致小袋·分享装'，主打60g黄金容量+小猪佩奇IP+清洁标签，建立'孩子喜欢、妈妈放心'的双用户心智。",
+    "product_positioning": {
+      "category": "儿童健康零食",
+      "segment": "中高端山楂棒",
+      "target_users": {
+        "primary": "3-12岁儿童（使用者）",
+        "decision_maker": "80/90后父母（购买者）"
+      },
+      "core_positioning": "精致小袋，分享快乐",
+      "key_promise": "每一口都是妈妈放心的味道"
+    },
+    "dual_user_strategy": {
+      "for_children": {
+        "attractors": [
+          "小猪佩奇IP形象",
+          "8种表情收集玩法",
+          "酸甜适中口感",
+          "独立包装可分享"
+        ],
+        "key_message": "和佩奇一起分享快乐！",
+        "communication_channels": ["动画贴片", "短视频", "线下试吃"]
+      },
+      "for_parents": {
+        "trust_signals": [
+          "配料表仅4种（清洁标签）",
+          "0防腐剂0人工色素",
+          "60g适中份量控制",
+          "小猪佩奇正版授权"
+        ],
+        "key_message": "配料简单，妈妈放心",
+        "pain_points_addressed": [
+          "担心添加剂 → 仅4种配料",
+          "担心吃多 → 60g小袋控制",
+          "担心安全 → 正版IP品质保证",
+          "担心不好吃 → 酸甜适口孩子爱"
+        ]
+      }
+    },
+    "usp_hierarchy": {
+      "primary_usp": "小猪佩奇联名 + 60g精致分享装",
+      "secondary_usps": [
+        "清洁标签：仅4种配料",
+        "独立包装：8支8种佩奇表情",
+        "黄金容量：不多不少刚刚好"
+      ],
+      "supporting_points": [
+        "低温烘焙保留营养",
+        "可重复密封袋保鲜",
+        "正版授权品质保证"
+      ]
+    },
+    "naming_options": {
+      "option_a": {
+        "name": "佩奇山楂棒棒",
+        "tagline": "和佩奇分享快乐",
+        "rationale": "直接关联IP，简单好记"
+      },
+      "option_b": {
+        "name": "山楂小分享",
+        "tagline": "60g的快乐分享",
+        "rationale": "强调分享概念和规格"
+      },
+      "option_c": {
+        "name": "佩奇的山楂时光",
+        "tagline": "简单配料，纯粹快乐",
+        "rationale": "场景化，情感连接"
+      },
+      "recommendation": "option_a - 佩奇山楂棒棒，直接借势IP认知"
+    },
+    "visual_hammer": {
+      "concept": "佩奇手持山楂棒的开怀笑容",
+      "application": "包装C位+电商主图+宣传海报",
+      "color": "山楂红+佩奇粉"
+    },
+    "verbal_hammer": {
+      "slogan": "配料简单，妈妈放心",
+      "application": "包装背面+电商详情+口播",
+      "rationale": "直击家长最关心的配料表痛点"
+    },
+    "content_angles": {
+      "toutiao": [
+        "配料表对比：我们的山楂棒只有4种配料",
+        "60g刚刚好：儿童零食份量控制指南",
+        "佩奇联名：正版授权背后的故事"
+      ],
+      "xiaohongshu": [
+        "小红书开箱：佩奇山楂棒值不值得买？",
+        "配料表干净的零食推荐",
+        "孩子零食分享：和小伙伴一起收集佩奇表情"
+      ],
+      "douyin": [
+        "孩子看到包装的反应",
+        "配料表大挑战：你能念完吗？",
+        "8种佩奇表情，你集齐了吗？"
+      ]
+    }
+  },
+  "next_action": "Zoe/M3定价策略"
+}

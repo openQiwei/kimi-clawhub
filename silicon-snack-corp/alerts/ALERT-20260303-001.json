@@ -1,0 +1,96 @@
+{
+  "alert_id": "ALERT-20260303-001",
+  "alert_type": "竞品上新 + 法规变更",
+  "severity": "🔴 高",
+  "detected_by": "Zoe/M1 市场监控",
+  "timestamp": "2026-03-03T01:30:00+08:00",
+  "details": {
+    "competitor_news": {
+      "brand": "金晔",
+      "action": "新品发布",
+      "product": "益生菌山楂吸吸乐",
+      "spec": "100g自立袋装",
+      "price": "¥19.9",
+      "channel": "山姆会员店独家首发",
+      "launch_date": "2026-03-02",
+      "key_features": [
+        "添加10亿CFU活性益生菌",
+        "可吸食形态",
+        "0添加防腐剂",
+        "自立袋设计"
+      ],
+      "ip": "无IP，纯功能诉求"
+    },
+    "regulatory_change": {
+      "authority": "国家市场监督管理总局",
+      "notice": "2026年第12号公告",
+      "effective_date": "2026-04-01",
+      "changes": [
+        {
+          "category": "益生菌声称",
+          "before": "可声称'含有活性益生菌'",
+          "after": "需标注具体菌株编号及活菌数，禁止暗示功效",
+          "impact": "标签需修改"
+        },
+        {
+          "category": "儿童零食包装",
+          "before": "警示语建议标注",
+          "after": "3岁以下警示语强制要求字体高度≥3mm",
+          "impact": "包装设计需调整"
+        }
+      ]
+    }
+  },
+  "kai_risk_assessment": {
+    "executive_summary": "金晔新品与我们在研产品高度重合，存在直接竞争。法规变更对现有设计方案有影响，需4月1日前完成标签调整。",
+    
+    "competitive_risk": {
+      "level": "🔴 高",
+      "analysis": {
+        "product_overlap": "金晔'益生菌山楂吸吸乐'与我们规划的'佩奇益生菌山楂吸吸乐'高度重合",
+        "price_positioning": "¥19.9 vs 我们预估¥15-18，金晔定位更高",
+        "channel_advantage": "山姆首发占据制高点，我们尚未进入山姆",
+        "timing_disadvantage": "金晔已上市，我们还在开发阶段",
+        "differentiation_opportunity": "金晔无IP，我们的小猪佩奇IP是差异化机会"
+      },
+      "recommendations": [
+        "加速开发进度，争取Q2上市",
+        "强化IP联名差异化，避免功能诉求正面竞争",
+        "考虑差异化规格（60g vs 金晔100g）",
+        "启动山姆渠道准入谈判"
+      ]
+    },
+    
+    "compliance_risk": {
+      "level": "🟡 中",
+      "analysis": {
+        "probiotic_labeling": "当前设计方案'含活性益生菌'需修改为'含乳双歧杆菌HN019，10^9 CFU/袋'",
+        "warning_text": "3岁以下警示语需检查字体高度，当前设计可能不足3mm",
+        "grandfather_clause": "2026-04-01前已生产产品可销售至保质期结束"
+      },
+      "action_required": [
+        "立即更新标签设计方案",
+        "修改益生菌声称用语",
+        "调整警示语字体大小",
+        "4月1日前完成新旧标签切换计划"
+      ]
+    },
+    
+    "overall_risk_rating": "🔴 高",
+    "mitigation_priority": [
+      "P0: 4月1日前完成标签合规调整",
+      "P1: 加速产品开发，缩短上市周期",
+      "P2: 启动山姆渠道谈判",
+      "P3: 强化IP差异化策略"
+    ],
+    
+    "contingency_plan": {
+      "if_competitor_dominates": "转向功能差异化（如添加DHA/钙等金晔没有的成分）",
+      "if_sam_rejected": "优先进入母婴店和便利店渠道",
+      "if_price_war": "推出基础版（无益生菌）打价格，功能版维持溢价"
+    }
+  },
+  "status": "待处理",
+  "assigned_to": "Luna",
+  "next_action": "召集紧急会议，制定应对策略"
+}

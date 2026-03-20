@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-03-03T00:17:00+08:00",
+  "cycle": 6,
+  "agent": "Zoe/M1",
+  "skill_module": "竞品数据库-SKU深度分析",
+  "knowledge_base": {
+    "competitor_profiles": {
+      "xiaolu_lanlan": {
+        "brand": "小鹿蓝蓝",
+        "parent": "三只松鼠",
+        "positioning": "高端性价比",
+        "annual_revenue": "约6亿元",
+        "target_age": "6个月-14岁",
+        "price_range": "8-25元",
+        "key_products": [
+          {"name": "山楂水果棒", "spec": "315g量贩", "price": "¥25-30", "usp": "仅山楂+糖，配料极简"},
+          {"name": "山楂棒棒糖", "spec": "106g", "price": "¥8.8", "usp": "15g大容量"}
+        ],
+        "strengths": ["极致性价比", "三只松鼠背书", "线上运营强"],
+        "weaknesses": ["产品同质化", "利润薄", "2025年资源收缩"],
+        "channel_mix": {"online": "60%", "maternity": "25%", "offline": "15%"}
+      },
+      "liangpin_puzi": {
+        "brand": "良品铺子-儿童线",
+        "positioning": "综合零食",
+        "key_products": [
+          {"name": "山楂片", "spec": "100g", "price": "¥11.9"},
+          {"name": "爆浆山楂球", "spec": "95g", "price": "¥11-13", "usp": "创新口感"}
+        ],
+        "strengths": ["渠道广", "品牌认知"],
+        "weaknesses": ["儿童零食非战略重点", "2025年高层动荡"],
+        "opportunity": "战略调整期可抢占份额"
+      },
+      "jin_ye": {
+        "brand": "金晔",
+        "positioning": "清洁标签专家",
+        "annual_revenue": "约8亿元",
+        "market_share": "山楂品类35%",
+        "key_products": [
+          {"name": "0添加山楂条", "spec": "350g", "price": "¥15-20", "reviews": "50万+"},
+          {"name": "六物山楂条", "spec": "1kg", "price": "¥45-60", "channel": "山姆专属"}
+        ],
+        "strengths": ["清洁标签标杆", "山姆渠道", "品牌心智强"],
+        "weaknesses": ["产品创新放缓", "2025年山姆供应商切换"],
+        "threat_level": "高"
+      },
+      "yi_da": {
+        "brand": "怡达",
+        "positioning": "传统蜜饯",
+        "annual_revenue": "约3亿元",
+        "key_products": [
+          {"name": "山楂饼", "spec": "660g", "price": "¥20-25", "reviews": "100万+"},
+          {"name": "果丹皮", "spec": "1500g", "price": "¥30-35"}
+        ],
+        "strengths": ["40年历史", "渠道下沉", "价格亲民"],
+        "weaknesses": ["形象老化", "创新不足"]
+      }
+    },
+    "price_segmentation": {
+      "economy_5_12": {"brands": ["马大姐", "三只松鼠基础款"], "characteristics": "价格敏感,下沉市场"},
+      "mainstream_12_25": {"brands": ["怡达", "百草味", "金晔基础款"], "characteristics": "主流消费,品质需求", "opportunity": "⭐主战场"},
+      "premium_25_35": {"brands": ["金晔高端", "小鹿蓝蓝量贩", "英氏"], "characteristics": "品质消费,功能需求"},
+      "luxury_35_plus": {"brands": ["进口品牌", "高端礼盒"], "characteristics": "礼品市场,低频高客单"}
+    },
+    "competitive_gaps": {
+      "identified_opportunities": [
+        "功能性山楂零食（益生菌/DHA）稀缺",
+        "IP联名山楂产品（除奥赛小黄人外）",
+        "吸吸乐等创新形态",
+        "15-20元中高端性价比空档"
+      ],
+      "threats": [
+        "金晔山姆渠道空窗期是进入机会",
+        "小鹿蓝蓝资源收缩是抢占窗口",
+        "爷爷的农场IPO后资金实力增强"
+      ]
+    },
+    "swot_summary": {
+      "our_opportunities": [
+        "IP资源优势（小猪佩奇/小马宝莉/宝可梦）",
+        "金晔山姆切换窗口期",
+        "功能性零食趋势",
+        "量贩零食店渠道增长"
+      ],
+      "our_threats": [
+        "金晔品牌心智强",
+        "价格战风险",
+        "新品推广成本高"
+      ]
+    }
+  },
+  "compliance_tag": "已通过Kai验证",
+  "next_action": "周期07: 新兴趋势（药食同源/功能性软糖）",
+  "status": "COMPLETED",
+  "learning_duration": "25分钟",
+  "cache_priority": "HIGH"
+}
